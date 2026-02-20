@@ -1,0 +1,610 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Productivity Pattern Analysis Report</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px 30px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        
+        .header p {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+        
+        .header .timestamp {
+            font-size: 0.9em;
+            margin-top: 15px;
+            opacity: 0.8;
+        }
+        
+        .content {
+            padding: 40px;
+        }
+        
+        .section {
+            margin-bottom: 50px;
+        }
+        
+        .section-title {
+            font-size: 1.8em;
+            color: #667eea;
+            margin-bottom: 25px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #667eea;
+        }
+        
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+        
+        .grid-3 {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        
+        .chart-container {
+            position: relative;
+            height: 400px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+        
+        .chart-container.small {
+            height: 300px;
+        }
+        
+        .card {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            border-left: 5px solid #667eea;
+        }
+        
+        .card.success {
+            border-left-color: #2ecc71;
+            background: linear-gradient(135deg, #d4edda 0%, #c3e6cb 100%);
+        }
+        
+        .card.warning {
+            border-left-color: #f39c12;
+            background: linear-gradient(135deg, #fff3cd 0%, #ffeaa7 100%);
+        }
+        
+        .card.danger {
+            border-left-color: #e74c3c;
+            background: linear-gradient(135deg, #f8d7da 0%, #f5c6cb 100%);
+        }
+        
+        .card h3 {
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 1.2em;
+        }
+        
+        .card p {
+            color: #555;
+            line-height: 1.6;
+        }
+        
+        .metric {
+            text-align: center;
+            padding: 20px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .metric .value {
+            font-size: 2.5em;
+            font-weight: bold;
+            color: #667eea;
+            margin-bottom: 5px;
+        }
+        
+        .metric .label {
+            color: #666;
+            font-size: 0.95em;
+        }
+        
+        .recommendation {
+            background: white;
+            border: 2px solid #667eea;
+            border-radius: 10px;
+            padding: 25px;
+            margin-bottom: 20px;
+        }
+        
+        .recommendation h4 {
+            color: #667eea;
+            margin-bottom: 15px;
+            font-size: 1.3em;
+        }
+        
+        .recommendation .strategy {
+            background: #f0f4ff;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 10px 0;
+            border-left: 4px solid #667eea;
+        }
+        
+        .recommendation .strategy strong {
+            color: #667eea;
+        }
+        
+        .recommendation .impact {
+            background: #f0fff4;
+            padding: 15px;
+            border-radius: 5px;
+            margin-top: 10px;
+            border-left: 4px solid #2ecc71;
+        }
+        
+        .recommendation .impact strong {
+            color: #2ecc71;
+        }
+        
+        .time-slot {
+            background: #f0f4ff;
+            padding: 10px 15px;
+            border-radius: 5px;
+            margin: 5px 0;
+            display: inline-block;
+            margin-right: 10px;
+        }
+        
+        .list-item {
+            padding: 12px;
+            margin: 8px 0;
+            background: white;
+            border-left: 4px solid #667eea;
+            border-radius: 3px;
+        }
+        
+        .footer {
+            background: #f8f9fa;
+            padding: 30px;
+            text-align: center;
+            color: #666;
+            border-top: 1px solid #e0e0e0;
+        }
+        
+        @media (max-width: 768px) {
+            .grid-2, .grid-3 {
+                grid-template-columns: 1fr;
+            }
+            
+            .header h1 {
+                font-size: 1.8em;
+            }
+            
+            .content {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🎯 Behavioral Habit Pattern Analysis</h1>
+            <p>30-Day Productivity Insights & Schedule Optimization</p>
+            <div class="timestamp">Generated on February 20, 2026 at 17:29:23</div>
+        </div>
+        
+        <div class="content">
+            <!-- Executive Summary -->
+            <div class="section">
+                <h2 class="section-title">📊 Executive Summary</h2>
+                <div class="grid-3">
+                    <div class="metric">
+                        <div class="value">263</div>
+                        <div class="label">Activities Logged</div>
+                    </div>
+                    <div class="metric">
+                        <div class="value">7</div>
+                        <div class="label">Days Analyzed</div>
+                    </div>
+                    <div class="metric">
+                        <div class="value">1617</div>
+                        <div class="label">Avg Daily Work (min)</div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Hourly Productivity Analysis -->
+            <div class="section">
+                <h2 class="section-title">⏰ Hourly Productivity Analysis</h2>
+                
+                <div class="chart-container">
+                    <canvas id="hourlyChart"></canvas>
+                </div>
+                
+                <div class="grid-2">
+                    <div>
+                        <h3 style="color: #667eea; margin-bottom: 15px;">🚀 Peak Productivity Hours</h3>
+                        <div class="card success">
+                            <div class="list-item">14:00 - 15:00: <strong>6.15/10</strong> (Deep Work)</div><div class="list-item">11:00 - 12:00: <strong>5.31/10</strong> (Deep Work)</div><div class="list-item">15:00 - 16:00: <strong>5.23/10</strong> (Deep Work)</div><div class="list-item">16:00 - 17:00: <strong>5.22/10</strong> (Email/Communication)</div><div class="list-item">09:00 - 10:00: <strong>5.11/10</strong> (Deep Work)</div>
+                        </div>
+                    </div>
+                    <div>
+                        <h3 style="color: #e74c3c; margin-bottom: 15px;">⚠️ Low Productivity Hours</h3>
+                        <div class="card danger">
+                            <div class="list-item">12:00 - 13:00: <strong>3.17/10</strong> (Email/Communication)</div><div class="list-item">17:00 - 18:00: <strong>3.55/10</strong> (Admin Tasks)</div><div class="list-item">18:00 - 19:00: <strong>3.92/10</strong> (Admin Tasks)</div><div class="list-item">13:00 - 14:00: <strong>4.62/10</strong> (Email/Communication)</div><div class="list-item">10:00 - 11:00: <strong>4.88/10</strong> (Deep Work)</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Daily Patterns -->
+            <div class="section">
+                <h2 class="section-title">📅 Daily Pattern Analysis</h2>
+                
+                <div class="chart-container">
+                    <canvas id="dailyChart"></canvas>
+                </div>
+                
+                <div class="grid-2">
+                    <div>
+                        <h3 style="color: #667eea; margin-bottom: 15px;">Daily Breakdown</h3>
+                        <div class="card"><h3>Monday</h3><p><strong>Productivity:</strong> 4.88/10</p><p><strong>Work Time:</strong> 1997 mins</p><p><strong>Sessions:</strong> 50</p></div><div class="card"><h3>Tuesday</h3><p><strong>Productivity:</strong> 4.4/10</p><p><strong>Work Time:</strong> 1987 mins</p><p><strong>Sessions:</strong> 48</p></div><div class="card"><h3>Wednesday</h3><p><strong>Productivity:</strong> 4.72/10</p><p><strong>Work Time:</strong> 1950 mins</p><p><strong>Sessions:</strong> 46</p></div><div class="card"><h3>Thursday</h3><p><strong>Productivity:</strong> 5.18/10</p><p><strong>Work Time:</strong> 2749 mins</p><p><strong>Sessions:</strong> 60</p></div><div class="card"><h3>Friday</h3><p><strong>Productivity:</strong> 4.88/10</p><p><strong>Work Time:</strong> 2487 mins</p><p><strong>Sessions:</strong> 56</p></div><div class="card"><h3>Saturday</h3><p><strong>Productivity:</strong> 7.18/10</p><p><strong>Work Time:</strong> 105 mins</p><p><strong>Sessions:</strong> 2</p></div><div class="card"><h3>Sunday</h3><p><strong>Productivity:</strong> 6.8/10</p><p><strong>Work Time:</strong> 47 mins</p><p><strong>Sessions:</strong> 1</p></div>
+                    </div>
+                    <div>
+                        <h3 style="color: #667eea; margin-bottom: 15px;">Activity Distribution</h3>
+                        <div class="chart-container small">
+                            <canvas id="activityChart"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Activity Effectiveness -->
+            <div class="section">
+                <h2 class="section-title">🎯 Activity Effectiveness Analysis</h2>
+                
+                <div class="chart-container">
+                    <canvas id="activityEffectiveChart"></canvas>
+                </div>
+                
+                <div style="margin-top: 25px;">
+                    <h3 style="color: #667eea; margin-bottom: 15px;">Activity Metrics</h3>
+                    <div class="card"><h3>Deep Work</h3><p><strong>Avg Productivity:</strong> 8.92/10</p><p><strong>Frequency:</strong> 68 sessions (5323 min)</p><p><strong>Preferred Energy:</strong> very_high</p></div><div class="card"><h3>Meeting</h3><p><strong>Avg Productivity:</strong> 6.6/10</p><p><strong>Frequency:</strong> 31 sessions (1876 min)</p><p><strong>Preferred Energy:</strong> medium</p></div><div class="card"><h3>Email/Communication</h3><p><strong>Avg Productivity:</strong> 5.61/10</p><p><strong>Frequency:</strong> 49 sessions (1449 min)</p><p><strong>Preferred Energy:</strong> medium</p></div><div class="card"><h3>Admin Tasks</h3><p><strong>Avg Productivity:</strong> 4.66/10</p><p><strong>Frequency:</strong> 41 sessions (1149 min)</p><p><strong>Preferred Energy:</strong> low</p></div><div class="card"><h3>Break</h3><p><strong>Avg Productivity:</strong> 0/10</p><p><strong>Frequency:</strong> 74 sessions (1525 min)</p><p><strong>Preferred Energy:</strong> recovering</p></div>
+                </div>
+            </div>
+            
+            <!-- Recommendations -->
+            <div class="section">
+                <h2 class="section-title">💡 Schedule Optimization Recommendations</h2>
+                
+                
+                <div class="recommendation">
+                    <h4>1. Deep Work Schedule</h4>
+                    <div class="strategy">
+                        <strong>Strategy:</strong> Block 2-3 hour sessions during peak productivity windows
+                    </div>
+                    <div class="strategy">
+                        <strong>Reasoning:</strong> Your peak productivity hours show 0 strong candidates
+                    </div>
+                    
+                    <div class="impact">
+                        <strong>Expected Impact:</strong> Increase deep work output by 20-30%
+                    </div>
+                </div>
+                
+                <div class="recommendation">
+                    <h4>2. Meeting Consolidation</h4>
+                    <div class="strategy">
+                        <strong>Strategy:</strong> Batch all meetings into 2-3 time slots, preferably 1-2 PM
+                    </div>
+                    <div class="strategy">
+                        <strong>Reasoning:</strong> These windows have 3.17/10 productivity anyway
+                    </div>
+                    <div class="strategy"><strong>Key Windows:</strong> 12:00-13:00, 17:00-18:00</div>
+                    <div class="impact">
+                        <strong>Expected Impact:</strong> Free up 2-3 hours of uninterrupted deep work time
+                    </div>
+                </div>
+                
+                <div class="recommendation">
+                    <h4>3. Break Optimization</h4>
+                    <div class="strategy">
+                        <strong>Strategy:</strong> Implement optimization strategy
+                    </div>
+                    <div class="strategy">
+                        <strong>Reasoning:</strong> Pre-emptive breaks prevent deeper energy crashes
+                    </div>
+                    <div class="strategy"><strong>Key Windows:</strong> 10:00-10:20, 12:00-12:20</div>
+                    <div class="impact">
+                        <strong>Expected Impact:</strong> Improve overall afternoon productivity by 15-25%
+                    </div>
+                </div>
+                
+                <div class="recommendation">
+                    <h4>4. Task Batching Strategy</h4>
+                    <div class="strategy">
+                        <strong>Strategy:</strong> Implement optimization strategy
+                    </div>
+                    <div class="strategy">
+                        <strong>Reasoning:</strong> Based on behavioral patterns analysis
+                    </div>
+                    
+                    <div class="impact">
+                        <strong>Expected Impact:</strong> Reduce context switching overhead by 30-40%
+                    </div>
+                </div>
+                
+                <div class="recommendation">
+                    <h4>5. Weekly Structure</h4>
+                    <div class="strategy">
+                        <strong>Strategy:</strong> Implement optimization strategy
+                    </div>
+                    <div class="strategy">
+                        <strong>Reasoning:</strong> Based on behavioral patterns analysis
+                    </div>
+                    
+                    <div class="impact">
+                        <strong>Expected Impact:</strong> Align work priorities with energy patterns for 25-35% better outcomes
+                    </div>
+                </div>
+                
+                <div class="recommendation">
+                    <h4>6. Distraction Prevention Protocol</h4>
+                    <div class="strategy">
+                        <strong>Strategy:</strong> Implement optimization strategy
+                    </div>
+                    <div class="strategy">
+                        <strong>Reasoning:</strong> Based on behavioral patterns analysis
+                    </div>
+                    
+                    <div class="impact">
+                        <strong>Expected Impact:</strong> Increase deep work output by 35-50%
+                    </div>
+                </div>
+                
+            </div>
+            
+            <!-- Implementation Timeline -->
+            <div class="section">
+                <h2 class="section-title">📋 Implementation Timeline</h2>
+                
+                <div class="grid-2">
+                    <div class="card"><h3>Week 1</h3><p>Set deep work hours and consolidate meetings</p></div><div class="card"><h3>Week 2</h3><p>Enable distraction prevention and task batching</p></div><div class="card"><h3>Week 3</h3><p>Optimize break timing and weekly structure</p></div><div class="card"><h3>Week 4</h3><p>Monitor and fine-tune based on results</p></div>
+                </div>
+            </div>
+            
+            <!-- Key Insights -->
+            <div class="section">
+                <h2 class="section-title">✨ Key Insights & Action Items</h2>
+                
+                <div class="card success">
+                    <h3>✅ Strengths</h3>
+                    <div class="list-item">Strong peak productivity during 14:00 - 15:00 with 6.15/10 score</div>
+                    <div class="list-item">Consistent deep work capability - 68 deep work sessions logged</div>
+                    <div class="list-item">Clear daily and weekly patterns identified for optimization</div>
+                </div>
+                
+                <div class="card warning">
+                    <h3>⚠️ Improvement Areas</h3>
+                    <div class="list-item">Afternoon slump detected around 12:00 - 13:00 (avg 3.17/10)</div>
+                    <div class="list-item">Meeting interruptions fragmenting deep work blocks</div>
+                    <div class="list-item">Inconsistent break patterns reducing overall productivity</div>
+                </div>
+                
+                <div class="card success">
+                    <h3>🎯 Priority Actions</h3>
+                    <div class="list-item"><strong>Priority 1:</strong> Block 2-3 hour deep work sessions during 14:00 - 15:00-15:00 - 16:00 window</div>
+                    <div class="list-item"><strong>Priority 2:</strong> Consolidate all meetings to 1-2 predefined slots per day</div>
+                    <div class="list-item"><strong>Priority 3:</strong> Schedule preventive breaks at energy dip points</div>
+                    <div class="list-item"><strong>Priority 4:</strong> Enable focus mode/distraction prevention during peak hours</div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>📊 Behavioral Habit Pattern Miner v1.0</p>
+            <p>Analysis Period: 30 days | Activities Analyzed: 263</p>
+            <p style="margin-top: 15px; font-size: 0.9em; color: #999;">This report provides data-driven insights for schedule optimization. Results are based on logged behavioral patterns.</p>
+        </div>
+    </div>
+    
+    <script>
+        // Hourly Productivity Chart
+        const hourlyCtx = document.getElementById('hourlyChart').getContext('2d');
+        new Chart(hourlyCtx, {
+            type: 'line',
+            data: {
+                labels: ["08:00", "09:00", "10:00", "11:00", "12:00", "13:00", "14:00", "15:00", "16:00", "17:00", "18:00"],
+                datasets: [{
+                    label: 'Average Productivity Score',
+                    data: [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
+                    borderColor: '#667eea',
+                    backgroundColor: 'rgba(102, 126, 234, 0.1)',
+                    borderWidth: 3,
+                    fill: true,
+                    tension: 0.4,
+                    pointBackgroundColor: '#667eea',
+                    pointBorderColor: '#fff',
+                    pointBorderWidth: 2,
+                    pointRadius: 5,
+                    pointHoverRadius: 7
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        display: true,
+                        position: 'top',
+                    },
+                    title: {
+                        display: true,
+                        text: 'Productivity by Hour of Day'
+                    }
+                },
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        max: 10,
+                        ticks: {
+                            callback: function(value) {
+                                return value + '/10';
+                            }
+                        }
+                    }
+                }
+            }
+        });
+        
+        // Daily Productivity Chart
+        const dailyCtx = document.getElementById('dailyChart').getContext('2d');
+        new Chart(dailyCtx, {
+            type: 'bar',
+            data: {
+                labels: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
+                datasets: [{
+                    label: 'Average Productivity (0-10)',
+                    data: [4.88, 4.4, 4.72, 5.18, 4.88, 7.18, 6.8],
+                    backgroundColor: [
+                        'rgba(102, 126, 234, 0.7)',
+                        'rgba(118, 75, 162, 0.7)',
+                        'rgba(102, 126, 234, 0.8)',
+                        'rgba(118, 75, 162, 0.8)',
+                        'rgba(102, 126, 234, 0.7)',
+                        'rgba(150, 150, 150, 0.5)',
+                        'rgba(150, 150, 150, 0.5)'
+                    ],
+                    borderColor: '#667eea',
+                    borderWidth: 2
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    title: {
+                        display: true,
+                        text: 'Daily Average Productivity'
+                    }
+                },
+                scales: {
+                    y: {
+                        beginAtZero: true,
+                        max: 10,
+                        ticks: {
+                            callback: function(value) {
+                                return value + '/10';
+                            }
+                        }
+                    }
+                }
+            }
+        });
+        
+        // Activity Effectiveness Chart
+        const activityCtx = document.getElementById('activityEffectiveChart').getContext('2d');
+        const activityColors = ['rgba(102, 126, 234, 0.7)', 'rgba(118, 75, 162, 0.7)', 'rgba(46, 204, 113, 0.7)', 'rgba(243, 156, 18, 0.7)', 'rgba(231, 76, 60, 0.7)'];
+        new Chart(activityCtx, {
+            type: 'bar',
+            data: {
+                labels: ["Deep Work", "Meeting", "Email/Communication", "Admin Tasks", "Break"],
+                datasets: [
+                    {
+                        label: 'Average Productivity (0-10)',
+                        data: [8.92, 6.6, 5.61, 4.66, 0],
+                        backgroundColor: activityColors,
+                        borderColor: '#667eea',
+                        borderWidth: 2,
+                        yAxisID: 'y'
+                    },
+                    {
+                        label: 'Frequency (Sessions)',
+                        data: [68, 31, 49, 41, 74],
+                        backgroundColor: 'rgba(100, 100, 100, 0.3)',
+                        borderColor: '#666',
+                        borderWidth: 1,
+                        yAxisID: 'y1'
+                    }
+                ]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    title: {
+                        display: true,
+                        text: 'Activity Effectiveness Analysis'
+                    },
+                    legend: {
+                        display: true,
+                        position: 'top'
+                    }
+                },
+                scales: {
+                    y: {
+                        title: {
+                            display: true,
+                            text: 'Average Productivity (0-10)'
+                        },
+                        position: 'left',
+                        max: 10
+                    },
+                    y1: {
+                        title: {
+                            display: true,
+                            text: 'Frequency (Sessions)'
+                        },
+                        position: 'right',
+                        grid: {
+                            drawOnChartArea: false
+                        }
+                    }
+                }
+            }
+        });
+    </script>
+</body>
+</html>

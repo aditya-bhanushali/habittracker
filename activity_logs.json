@@ -1,0 +1,2632 @@
+[
+  {
+    "timestamp": "2026-01-22T08:09:23.820718",
+    "date": "2026-01-22",
+    "day_of_week": "Thursday",
+    "hour": 8,
+    "activity_type": "Email/Communication",
+    "duration_minutes": 21,
+    "productivity_score": 5.0752515959844455,
+    "energy_level": "low"
+  },
+  {
+    "timestamp": "2026-01-22T08:49:23.820718",
+    "date": "2026-01-22",
+    "day_of_week": "Thursday",
+    "hour": 8,
+    "activity_type": "Admin Tasks",
+    "duration_minutes": 44,
+    "productivity_score": 3.009094916264954,
+    "energy_level": "low"
+  },
+  {
+    "timestamp": "2026-01-22T09:47:23.820718",
+    "date": "2026-01-22",
+    "day_of_week": "Thursday",
+    "hour": 9,
+    "activity_type": "Break",
+    "duration_minutes": 20,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-01-22T10:28:23.820718",
+    "date": "2026-01-22",
+    "day_of_week": "Thursday",
+    "hour": 10,
+    "activity_type": "Deep Work",
+    "duration_minutes": 89,
+    "productivity_score": 8.621804326454761,
+    "energy_level": "very_high"
+  },
+  {
+    "timestamp": "2026-01-22T10:28:23.820718",
+    "date": "2026-01-22",
+    "day_of_week": "Thursday",
+    "hour": 10,
+    "activity_type": "Break",
+    "duration_minutes": 20,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-01-22T10:36:23.820718",
+    "date": "2026-01-22",
+    "day_of_week": "Thursday",
+    "hour": 10,
+    "activity_type": "Deep Work",
+    "duration_minutes": 119,
+    "productivity_score": 9.252555607202515,
+    "energy_level": "high"
+  },
+  {
+    "timestamp": "2026-01-22T10:42:23.820718",
+    "date": "2026-01-22",
+    "day_of_week": "Thursday",
+    "hour": 10,
+    "activity_type": "Deep Work",
+    "duration_minutes": 79,
+    "productivity_score": 8.980007196528664,
+    "energy_level": "high"
+  },
+  {
+    "timestamp": "2026-01-22T13:04:23.820718",
+    "date": "2026-01-22",
+    "day_of_week": "Thursday",
+    "hour": 13,
+    "activity_type": "Meeting",
+    "duration_minutes": 32,
+    "productivity_score": 7.6399141400163355,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-01-22T13:20:23.820718",
+    "date": "2026-01-22",
+    "day_of_week": "Thursday",
+    "hour": 13,
+    "activity_type": "Email/Communication",
+    "duration_minutes": 37,
+    "productivity_score": 4.486059440086554,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-01-22T14:30:23.820718",
+    "date": "2026-01-22",
+    "day_of_week": "Thursday",
+    "hour": 14,
+    "activity_type": "Meeting",
+    "duration_minutes": 41,
+    "productivity_score": 6.630761158189522,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-01-22T16:00:23.820718",
+    "date": "2026-01-22",
+    "day_of_week": "Thursday",
+    "hour": 16,
+    "activity_type": "Meeting",
+    "duration_minutes": 74,
+    "productivity_score": 7.390443590936934,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-01-22T16:10:23.820718",
+    "date": "2026-01-22",
+    "day_of_week": "Thursday",
+    "hour": 16,
+    "activity_type": "Deep Work",
+    "duration_minutes": 45,
+    "productivity_score": 9.123226754933603,
+    "energy_level": "very_high"
+  },
+  {
+    "timestamp": "2026-01-22T17:25:23.820718",
+    "date": "2026-01-22",
+    "day_of_week": "Thursday",
+    "hour": 17,
+    "activity_type": "Admin Tasks",
+    "duration_minutes": 18,
+    "productivity_score": 3.1277004888084012,
+    "energy_level": "low"
+  },
+  {
+    "timestamp": "2026-01-23T08:19:23.820718",
+    "date": "2026-01-23",
+    "day_of_week": "Friday",
+    "hour": 8,
+    "activity_type": "Admin Tasks",
+    "duration_minutes": 33,
+    "productivity_score": 5.5910102815846745,
+    "energy_level": "low"
+  },
+  {
+    "timestamp": "2026-01-23T09:03:23.820718",
+    "date": "2026-01-23",
+    "day_of_week": "Friday",
+    "hour": 9,
+    "activity_type": "Deep Work",
+    "duration_minutes": 57,
+    "productivity_score": 8.867835029856964,
+    "energy_level": "high"
+  },
+  {
+    "timestamp": "2026-01-23T09:47:23.820718",
+    "date": "2026-01-23",
+    "day_of_week": "Friday",
+    "hour": 9,
+    "activity_type": "Deep Work",
+    "duration_minutes": 108,
+    "productivity_score": 8.569923260082897,
+    "energy_level": "high"
+  },
+  {
+    "timestamp": "2026-01-23T10:20:23.820718",
+    "date": "2026-01-23",
+    "day_of_week": "Friday",
+    "hour": 10,
+    "activity_type": "Deep Work",
+    "duration_minutes": 120,
+    "productivity_score": 8.478404548255119,
+    "energy_level": "high"
+  },
+  {
+    "timestamp": "2026-01-23T11:10:23.820718",
+    "date": "2026-01-23",
+    "day_of_week": "Friday",
+    "hour": 11,
+    "activity_type": "Break",
+    "duration_minutes": 19,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-01-23T11:14:23.820718",
+    "date": "2026-01-23",
+    "day_of_week": "Friday",
+    "hour": 11,
+    "activity_type": "Deep Work",
+    "duration_minutes": 51,
+    "productivity_score": 8.608235916794245,
+    "energy_level": "high"
+  },
+  {
+    "timestamp": "2026-01-23T11:39:23.820718",
+    "date": "2026-01-23",
+    "day_of_week": "Friday",
+    "hour": 11,
+    "activity_type": "Break",
+    "duration_minutes": 14,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-01-23T12:18:23.820718",
+    "date": "2026-01-23",
+    "day_of_week": "Friday",
+    "hour": 12,
+    "activity_type": "Email/Communication",
+    "duration_minutes": 17,
+    "productivity_score": 5.986554840008398,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-01-23T12:54:23.820718",
+    "date": "2026-01-23",
+    "day_of_week": "Friday",
+    "hour": 12,
+    "activity_type": "Email/Communication",
+    "duration_minutes": 36,
+    "productivity_score": 4.569457403620947,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-01-23T15:06:23.820718",
+    "date": "2026-01-23",
+    "day_of_week": "Friday",
+    "hour": 15,
+    "activity_type": "Meeting",
+    "duration_minutes": 40,
+    "productivity_score": 6.748541836989215,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-01-23T15:28:23.820718",
+    "date": "2026-01-23",
+    "day_of_week": "Friday",
+    "hour": 15,
+    "activity_type": "Meeting",
+    "duration_minutes": 40,
+    "productivity_score": 6.396526711639783,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-01-23T15:44:23.820718",
+    "date": "2026-01-23",
+    "day_of_week": "Friday",
+    "hour": 15,
+    "activity_type": "Break",
+    "duration_minutes": 10,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-01-23T16:04:23.820718",
+    "date": "2026-01-23",
+    "day_of_week": "Friday",
+    "hour": 16,
+    "activity_type": "Admin Tasks",
+    "duration_minutes": 22,
+    "productivity_score": 5.5175670064937075,
+    "energy_level": "low"
+  },
+  {
+    "timestamp": "2026-01-24T10:35:23.820718",
+    "date": "2026-01-24",
+    "day_of_week": "Saturday",
+    "hour": 10,
+    "activity_type": "Deep Work",
+    "duration_minutes": 45,
+    "productivity_score": 8.209103923654954,
+    "energy_level": "high"
+  },
+  {
+    "timestamp": "2026-01-26T10:28:23.820718",
+    "date": "2026-01-26",
+    "day_of_week": "Monday",
+    "hour": 10,
+    "activity_type": "Deep Work",
+    "duration_minutes": 58,
+    "productivity_score": 8.38849523941052,
+    "energy_level": "high"
+  },
+  {
+    "timestamp": "2026-01-26T10:53:23.820718",
+    "date": "2026-01-26",
+    "day_of_week": "Monday",
+    "hour": 10,
+    "activity_type": "Deep Work",
+    "duration_minutes": 46,
+    "productivity_score": 8.351430831110068,
+    "energy_level": "very_high"
+  },
+  {
+    "timestamp": "2026-01-26T12:49:23.820718",
+    "date": "2026-01-26",
+    "day_of_week": "Monday",
+    "hour": 12,
+    "activity_type": "Email/Communication",
+    "duration_minutes": 24,
+    "productivity_score": 5.043473906349717,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-01-26T13:12:23.820718",
+    "date": "2026-01-26",
+    "day_of_week": "Monday",
+    "hour": 13,
+    "activity_type": "Break",
+    "duration_minutes": 26,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-01-26T14:43:23.820718",
+    "date": "2026-01-26",
+    "day_of_week": "Monday",
+    "hour": 14,
+    "activity_type": "Deep Work",
+    "duration_minutes": 91,
+    "productivity_score": 9.917445051397452,
+    "energy_level": "high"
+  },
+  {
+    "timestamp": "2026-01-26T14:51:23.820718",
+    "date": "2026-01-26",
+    "day_of_week": "Monday",
+    "hour": 14,
+    "activity_type": "Deep Work",
+    "duration_minutes": 76,
+    "productivity_score": 9.73794120566963,
+    "energy_level": "high"
+  },
+  {
+    "timestamp": "2026-01-26T15:12:23.820718",
+    "date": "2026-01-26",
+    "day_of_week": "Monday",
+    "hour": 15,
+    "activity_type": "Break",
+    "duration_minutes": 29,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-01-26T15:17:23.820718",
+    "date": "2026-01-26",
+    "day_of_week": "Monday",
+    "hour": 15,
+    "activity_type": "Meeting",
+    "duration_minutes": 42,
+    "productivity_score": 6.764226950622092,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-01-26T17:22:23.820718",
+    "date": "2026-01-26",
+    "day_of_week": "Monday",
+    "hour": 17,
+    "activity_type": "Admin Tasks",
+    "duration_minutes": 31,
+    "productivity_score": 3.8422473732111335,
+    "energy_level": "low"
+  },
+  {
+    "timestamp": "2026-01-27T09:02:23.820718",
+    "date": "2026-01-27",
+    "day_of_week": "Tuesday",
+    "hour": 9,
+    "activity_type": "Break",
+    "duration_minutes": 29,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-01-27T09:47:23.820718",
+    "date": "2026-01-27",
+    "day_of_week": "Tuesday",
+    "hour": 9,
+    "activity_type": "Email/Communication",
+    "duration_minutes": 36,
+    "productivity_score": 6.0893012940445335,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-01-27T12:59:23.820718",
+    "date": "2026-01-27",
+    "day_of_week": "Tuesday",
+    "hour": 12,
+    "activity_type": "Break",
+    "duration_minutes": 22,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-01-27T14:05:23.820718",
+    "date": "2026-01-27",
+    "day_of_week": "Tuesday",
+    "hour": 14,
+    "activity_type": "Deep Work",
+    "duration_minutes": 67,
+    "productivity_score": 9.137027904317659,
+    "energy_level": "high"
+  },
+  {
+    "timestamp": "2026-01-27T15:06:23.820718",
+    "date": "2026-01-27",
+    "day_of_week": "Tuesday",
+    "hour": 15,
+    "activity_type": "Deep Work",
+    "duration_minutes": 100,
+    "productivity_score": 8.997017540415852,
+    "energy_level": "very_high"
+  },
+  {
+    "timestamp": "2026-01-27T17:00:23.820718",
+    "date": "2026-01-27",
+    "day_of_week": "Tuesday",
+    "hour": 17,
+    "activity_type": "Admin Tasks",
+    "duration_minutes": 17,
+    "productivity_score": 3.456194541643611,
+    "energy_level": "low"
+  },
+  {
+    "timestamp": "2026-01-27T17:13:23.820718",
+    "date": "2026-01-27",
+    "day_of_week": "Tuesday",
+    "hour": 17,
+    "activity_type": "Break",
+    "duration_minutes": 26,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-01-27T17:14:23.820718",
+    "date": "2026-01-27",
+    "day_of_week": "Tuesday",
+    "hour": 17,
+    "activity_type": "Admin Tasks",
+    "duration_minutes": 23,
+    "productivity_score": 3.119764595380694,
+    "energy_level": "low"
+  },
+  {
+    "timestamp": "2026-01-27T17:21:23.820718",
+    "date": "2026-01-27",
+    "day_of_week": "Tuesday",
+    "hour": 17,
+    "activity_type": "Break",
+    "duration_minutes": 21,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-01-28T08:46:23.820718",
+    "date": "2026-01-28",
+    "day_of_week": "Wednesday",
+    "hour": 8,
+    "activity_type": "Admin Tasks",
+    "duration_minutes": 16,
+    "productivity_score": 4.668202681433504,
+    "energy_level": "low"
+  },
+  {
+    "timestamp": "2026-01-28T10:02:23.820718",
+    "date": "2026-01-28",
+    "day_of_week": "Wednesday",
+    "hour": 10,
+    "activity_type": "Break",
+    "duration_minutes": 23,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-01-28T10:16:23.820718",
+    "date": "2026-01-28",
+    "day_of_week": "Wednesday",
+    "hour": 10,
+    "activity_type": "Break",
+    "duration_minutes": 28,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-01-28T11:21:23.820718",
+    "date": "2026-01-28",
+    "day_of_week": "Wednesday",
+    "hour": 11,
+    "activity_type": "Deep Work",
+    "duration_minutes": 82,
+    "productivity_score": 9.866188057396817,
+    "energy_level": "very_high"
+  },
+  {
+    "timestamp": "2026-01-28T12:22:23.820718",
+    "date": "2026-01-28",
+    "day_of_week": "Wednesday",
+    "hour": 12,
+    "activity_type": "Meeting",
+    "duration_minutes": 34,
+    "productivity_score": 6.830955516423397,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-01-28T12:31:23.820718",
+    "date": "2026-01-28",
+    "day_of_week": "Wednesday",
+    "hour": 12,
+    "activity_type": "Email/Communication",
+    "duration_minutes": 38,
+    "productivity_score": 5.8182643015606255,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-01-28T13:49:23.820718",
+    "date": "2026-01-28",
+    "day_of_week": "Wednesday",
+    "hour": 13,
+    "activity_type": "Break",
+    "duration_minutes": 25,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-01-28T15:08:23.820718",
+    "date": "2026-01-28",
+    "day_of_week": "Wednesday",
+    "hour": 15,
+    "activity_type": "Deep Work",
+    "duration_minutes": 72,
+    "productivity_score": 9.76911328970693,
+    "energy_level": "very_high"
+  },
+  {
+    "timestamp": "2026-01-29T08:22:23.820718",
+    "date": "2026-01-29",
+    "day_of_week": "Thursday",
+    "hour": 8,
+    "activity_type": "Admin Tasks",
+    "duration_minutes": 36,
+    "productivity_score": 5.770175182057928,
+    "energy_level": "low"
+  },
+  {
+    "timestamp": "2026-01-29T10:23:23.820718",
+    "date": "2026-01-29",
+    "day_of_week": "Thursday",
+    "hour": 10,
+    "activity_type": "Break",
+    "duration_minutes": 22,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-01-29T11:02:23.820718",
+    "date": "2026-01-29",
+    "day_of_week": "Thursday",
+    "hour": 11,
+    "activity_type": "Deep Work",
+    "duration_minutes": 49,
+    "productivity_score": 8.320721423371246,
+    "energy_level": "very_high"
+  },
+  {
+    "timestamp": "2026-01-29T11:47:23.820718",
+    "date": "2026-01-29",
+    "day_of_week": "Thursday",
+    "hour": 11,
+    "activity_type": "Deep Work",
+    "duration_minutes": 90,
+    "productivity_score": 9.537040313102167,
+    "energy_level": "high"
+  },
+  {
+    "timestamp": "2026-01-29T12:14:23.820718",
+    "date": "2026-01-29",
+    "day_of_week": "Thursday",
+    "hour": 12,
+    "activity_type": "Email/Communication",
+    "duration_minutes": 31,
+    "productivity_score": 5.638651571907992,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-01-29T12:24:23.820718",
+    "date": "2026-01-29",
+    "day_of_week": "Thursday",
+    "hour": 12,
+    "activity_type": "Email/Communication",
+    "duration_minutes": 19,
+    "productivity_score": 6.379862813315445,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-01-29T13:19:23.820718",
+    "date": "2026-01-29",
+    "day_of_week": "Thursday",
+    "hour": 13,
+    "activity_type": "Email/Communication",
+    "duration_minutes": 30,
+    "productivity_score": 5.460542735558701,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-01-29T13:30:23.820718",
+    "date": "2026-01-29",
+    "day_of_week": "Thursday",
+    "hour": 13,
+    "activity_type": "Meeting",
+    "duration_minutes": 72,
+    "productivity_score": 7.578215062129555,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-01-29T15:24:23.820718",
+    "date": "2026-01-29",
+    "day_of_week": "Thursday",
+    "hour": 15,
+    "activity_type": "Break",
+    "duration_minutes": 25,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-01-29T15:25:23.820718",
+    "date": "2026-01-29",
+    "day_of_week": "Thursday",
+    "hour": 15,
+    "activity_type": "Break",
+    "duration_minutes": 26,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-01-29T15:38:23.820718",
+    "date": "2026-01-29",
+    "day_of_week": "Thursday",
+    "hour": 15,
+    "activity_type": "Deep Work",
+    "duration_minutes": 100,
+    "productivity_score": 8.459715163184992,
+    "energy_level": "very_high"
+  },
+  {
+    "timestamp": "2026-01-29T16:25:23.820718",
+    "date": "2026-01-29",
+    "day_of_week": "Thursday",
+    "hour": 16,
+    "activity_type": "Meeting",
+    "duration_minutes": 83,
+    "productivity_score": 5.6011609499991915,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-01-29T17:06:23.820718",
+    "date": "2026-01-29",
+    "day_of_week": "Thursday",
+    "hour": 17,
+    "activity_type": "Admin Tasks",
+    "duration_minutes": 39,
+    "productivity_score": 3.6972880241236235,
+    "energy_level": "low"
+  },
+  {
+    "timestamp": "2026-01-29T17:08:23.820718",
+    "date": "2026-01-29",
+    "day_of_week": "Thursday",
+    "hour": 17,
+    "activity_type": "Break",
+    "duration_minutes": 20,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-01-30T09:06:23.820718",
+    "date": "2026-01-30",
+    "day_of_week": "Friday",
+    "hour": 9,
+    "activity_type": "Deep Work",
+    "duration_minutes": 117,
+    "productivity_score": 9.992553674233395,
+    "energy_level": "very_high"
+  },
+  {
+    "timestamp": "2026-01-30T09:13:23.820718",
+    "date": "2026-01-30",
+    "day_of_week": "Friday",
+    "hour": 9,
+    "activity_type": "Deep Work",
+    "duration_minutes": 62,
+    "productivity_score": 8.578588562562995,
+    "energy_level": "very_high"
+  },
+  {
+    "timestamp": "2026-01-30T09:25:23.820718",
+    "date": "2026-01-30",
+    "day_of_week": "Friday",
+    "hour": 9,
+    "activity_type": "Deep Work",
+    "duration_minutes": 95,
+    "productivity_score": 8.334291879236728,
+    "energy_level": "high"
+  },
+  {
+    "timestamp": "2026-01-30T11:59:23.820718",
+    "date": "2026-01-30",
+    "day_of_week": "Friday",
+    "hour": 11,
+    "activity_type": "Break",
+    "duration_minutes": 29,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-01-30T12:52:23.820718",
+    "date": "2026-01-30",
+    "day_of_week": "Friday",
+    "hour": 12,
+    "activity_type": "Break",
+    "duration_minutes": 21,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-01-30T14:03:23.820718",
+    "date": "2026-01-30",
+    "day_of_week": "Friday",
+    "hour": 14,
+    "activity_type": "Email/Communication",
+    "duration_minutes": 44,
+    "productivity_score": 6.295940700121948,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-01-30T14:08:23.820718",
+    "date": "2026-01-30",
+    "day_of_week": "Friday",
+    "hour": 14,
+    "activity_type": "Meeting",
+    "duration_minutes": 31,
+    "productivity_score": 5.153958887033437,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-01-30T14:20:23.820718",
+    "date": "2026-01-30",
+    "day_of_week": "Friday",
+    "hour": 14,
+    "activity_type": "Break",
+    "duration_minutes": 30,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-01-30T14:32:23.820718",
+    "date": "2026-01-30",
+    "day_of_week": "Friday",
+    "hour": 14,
+    "activity_type": "Email/Communication",
+    "duration_minutes": 23,
+    "productivity_score": 4.848486713304391,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-01-30T14:38:23.820718",
+    "date": "2026-01-30",
+    "day_of_week": "Friday",
+    "hour": 14,
+    "activity_type": "Email/Communication",
+    "duration_minutes": 19,
+    "productivity_score": 5.129096553191709,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-01-30T15:17:23.820718",
+    "date": "2026-01-30",
+    "day_of_week": "Friday",
+    "hour": 15,
+    "activity_type": "Meeting",
+    "duration_minutes": 74,
+    "productivity_score": 6.289480607838527,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-01-30T17:28:23.820718",
+    "date": "2026-01-30",
+    "day_of_week": "Friday",
+    "hour": 17,
+    "activity_type": "Admin Tasks",
+    "duration_minutes": 17,
+    "productivity_score": 5.113471116890558,
+    "energy_level": "low"
+  },
+  {
+    "timestamp": "2026-01-30T17:36:23.820718",
+    "date": "2026-01-30",
+    "day_of_week": "Friday",
+    "hour": 17,
+    "activity_type": "Break",
+    "duration_minutes": 17,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-01-31T10:00:23.820718",
+    "date": "2026-01-31",
+    "day_of_week": "Saturday",
+    "hour": 10,
+    "activity_type": "Deep Work",
+    "duration_minutes": 60,
+    "productivity_score": 6.1499942944289225,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-02-01T10:31:23.820718",
+    "date": "2026-02-01",
+    "day_of_week": "Sunday",
+    "hour": 10,
+    "activity_type": "Deep Work",
+    "duration_minutes": 47,
+    "productivity_score": 6.799035960925263,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-02-02T08:02:23.820718",
+    "date": "2026-02-02",
+    "day_of_week": "Monday",
+    "hour": 8,
+    "activity_type": "Admin Tasks",
+    "duration_minutes": 24,
+    "productivity_score": 4.394448983540502,
+    "energy_level": "low"
+  },
+  {
+    "timestamp": "2026-02-02T10:19:23.820718",
+    "date": "2026-02-02",
+    "day_of_week": "Monday",
+    "hour": 10,
+    "activity_type": "Break",
+    "duration_minutes": 17,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-02-02T11:04:23.820718",
+    "date": "2026-02-02",
+    "day_of_week": "Monday",
+    "hour": 11,
+    "activity_type": "Deep Work",
+    "duration_minutes": 58,
+    "productivity_score": 9.032613553165671,
+    "energy_level": "very_high"
+  },
+  {
+    "timestamp": "2026-02-02T11:42:23.820718",
+    "date": "2026-02-02",
+    "day_of_week": "Monday",
+    "hour": 11,
+    "activity_type": "Break",
+    "duration_minutes": 20,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-02-02T12:43:23.820718",
+    "date": "2026-02-02",
+    "day_of_week": "Monday",
+    "hour": 12,
+    "activity_type": "Break",
+    "duration_minutes": 19,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-02-02T14:04:23.820718",
+    "date": "2026-02-02",
+    "day_of_week": "Monday",
+    "hour": 14,
+    "activity_type": "Deep Work",
+    "duration_minutes": 70,
+    "productivity_score": 9.739532860648447,
+    "energy_level": "very_high"
+  },
+  {
+    "timestamp": "2026-02-02T16:16:23.820718",
+    "date": "2026-02-02",
+    "day_of_week": "Monday",
+    "hour": 16,
+    "activity_type": "Email/Communication",
+    "duration_minutes": 31,
+    "productivity_score": 5.670455193940275,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-02-02T16:37:23.820718",
+    "date": "2026-02-02",
+    "day_of_week": "Monday",
+    "hour": 16,
+    "activity_type": "Break",
+    "duration_minutes": 26,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-02-02T16:45:23.820718",
+    "date": "2026-02-02",
+    "day_of_week": "Monday",
+    "hour": 16,
+    "activity_type": "Email/Communication",
+    "duration_minutes": 33,
+    "productivity_score": 4.769655618197154,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-02-02T17:05:23.820718",
+    "date": "2026-02-02",
+    "day_of_week": "Monday",
+    "hour": 17,
+    "activity_type": "Admin Tasks",
+    "duration_minutes": 26,
+    "productivity_score": 5.919415324000851,
+    "energy_level": "low"
+  },
+  {
+    "timestamp": "2026-02-02T18:17:23.820718",
+    "date": "2026-02-02",
+    "day_of_week": "Monday",
+    "hour": 18,
+    "activity_type": "Admin Tasks",
+    "duration_minutes": 23,
+    "productivity_score": 4.1967791894799555,
+    "energy_level": "low"
+  },
+  {
+    "timestamp": "2026-02-03T08:21:23.820718",
+    "date": "2026-02-03",
+    "day_of_week": "Tuesday",
+    "hour": 8,
+    "activity_type": "Admin Tasks",
+    "duration_minutes": 20,
+    "productivity_score": 4.698119239151133,
+    "energy_level": "low"
+  },
+  {
+    "timestamp": "2026-02-03T08:25:23.820718",
+    "date": "2026-02-03",
+    "day_of_week": "Tuesday",
+    "hour": 8,
+    "activity_type": "Email/Communication",
+    "duration_minutes": 26,
+    "productivity_score": 5.267141494781056,
+    "energy_level": "low"
+  },
+  {
+    "timestamp": "2026-02-03T08:47:23.820718",
+    "date": "2026-02-03",
+    "day_of_week": "Tuesday",
+    "hour": 8,
+    "activity_type": "Admin Tasks",
+    "duration_minutes": 37,
+    "productivity_score": 5.141090423765775,
+    "energy_level": "low"
+  },
+  {
+    "timestamp": "2026-02-03T09:27:23.820718",
+    "date": "2026-02-03",
+    "day_of_week": "Tuesday",
+    "hour": 9,
+    "activity_type": "Email/Communication",
+    "duration_minutes": 32,
+    "productivity_score": 5.448950066172372,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-02-03T11:19:23.820718",
+    "date": "2026-02-03",
+    "day_of_week": "Tuesday",
+    "hour": 11,
+    "activity_type": "Deep Work",
+    "duration_minutes": 80,
+    "productivity_score": 8.185419206201395,
+    "energy_level": "very_high"
+  },
+  {
+    "timestamp": "2026-02-03T12:05:23.820718",
+    "date": "2026-02-03",
+    "day_of_week": "Tuesday",
+    "hour": 12,
+    "activity_type": "Break",
+    "duration_minutes": 15,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-02-03T12:46:23.820718",
+    "date": "2026-02-03",
+    "day_of_week": "Tuesday",
+    "hour": 12,
+    "activity_type": "Break",
+    "duration_minutes": 20,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-02-03T12:56:23.820718",
+    "date": "2026-02-03",
+    "day_of_week": "Tuesday",
+    "hour": 12,
+    "activity_type": "Email/Communication",
+    "duration_minutes": 40,
+    "productivity_score": 5.08690090355095,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-02-03T14:30:23.820718",
+    "date": "2026-02-03",
+    "day_of_week": "Tuesday",
+    "hour": 14,
+    "activity_type": "Meeting",
+    "duration_minutes": 46,
+    "productivity_score": 7.617769422565711,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-02-03T15:02:23.820718",
+    "date": "2026-02-03",
+    "day_of_week": "Tuesday",
+    "hour": 15,
+    "activity_type": "Break",
+    "duration_minutes": 16,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-02-03T15:10:23.820718",
+    "date": "2026-02-03",
+    "day_of_week": "Tuesday",
+    "hour": 15,
+    "activity_type": "Break",
+    "duration_minutes": 17,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-02-03T15:29:23.820718",
+    "date": "2026-02-03",
+    "day_of_week": "Tuesday",
+    "hour": 15,
+    "activity_type": "Deep Work",
+    "duration_minutes": 91,
+    "productivity_score": 9.830874476695072,
+    "energy_level": "very_high"
+  },
+  {
+    "timestamp": "2026-02-03T15:58:23.820718",
+    "date": "2026-02-03",
+    "day_of_week": "Tuesday",
+    "hour": 15,
+    "activity_type": "Deep Work",
+    "duration_minutes": 74,
+    "productivity_score": 9.857216348058076,
+    "energy_level": "very_high"
+  },
+  {
+    "timestamp": "2026-02-03T16:27:23.820718",
+    "date": "2026-02-03",
+    "day_of_week": "Tuesday",
+    "hour": 16,
+    "activity_type": "Meeting",
+    "duration_minutes": 40,
+    "productivity_score": 5.41807790588974,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-02-03T17:38:23.820718",
+    "date": "2026-02-03",
+    "day_of_week": "Tuesday",
+    "hour": 17,
+    "activity_type": "Email/Communication",
+    "duration_minutes": 34,
+    "productivity_score": 6.364591970988577,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-02-04T08:09:23.820718",
+    "date": "2026-02-04",
+    "day_of_week": "Wednesday",
+    "hour": 8,
+    "activity_type": "Admin Tasks",
+    "duration_minutes": 27,
+    "productivity_score": 5.9871053152727765,
+    "energy_level": "low"
+  },
+  {
+    "timestamp": "2026-02-04T08:23:23.820718",
+    "date": "2026-02-04",
+    "day_of_week": "Wednesday",
+    "hour": 8,
+    "activity_type": "Admin Tasks",
+    "duration_minutes": 23,
+    "productivity_score": 5.738242827861201,
+    "energy_level": "low"
+  },
+  {
+    "timestamp": "2026-02-04T10:07:23.820718",
+    "date": "2026-02-04",
+    "day_of_week": "Wednesday",
+    "hour": 10,
+    "activity_type": "Break",
+    "duration_minutes": 17,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-02-04T10:30:23.820718",
+    "date": "2026-02-04",
+    "day_of_week": "Wednesday",
+    "hour": 10,
+    "activity_type": "Meeting",
+    "duration_minutes": 87,
+    "productivity_score": 5.817028184114541,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-02-04T10:56:23.820718",
+    "date": "2026-02-04",
+    "day_of_week": "Wednesday",
+    "hour": 10,
+    "activity_type": "Deep Work",
+    "duration_minutes": 105,
+    "productivity_score": 9.225366467668902,
+    "energy_level": "high"
+  },
+  {
+    "timestamp": "2026-02-04T11:33:23.820718",
+    "date": "2026-02-04",
+    "day_of_week": "Wednesday",
+    "hour": 11,
+    "activity_type": "Deep Work",
+    "duration_minutes": 81,
+    "productivity_score": 8.581328371951312,
+    "energy_level": "very_high"
+  },
+  {
+    "timestamp": "2026-02-04T13:09:23.820718",
+    "date": "2026-02-04",
+    "day_of_week": "Wednesday",
+    "hour": 13,
+    "activity_type": "Break",
+    "duration_minutes": 20,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-02-04T14:08:23.820718",
+    "date": "2026-02-04",
+    "day_of_week": "Wednesday",
+    "hour": 14,
+    "activity_type": "Break",
+    "duration_minutes": 26,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-02-04T14:12:23.820718",
+    "date": "2026-02-04",
+    "day_of_week": "Wednesday",
+    "hour": 14,
+    "activity_type": "Deep Work",
+    "duration_minutes": 48,
+    "productivity_score": 8.097724475936001,
+    "energy_level": "high"
+  },
+  {
+    "timestamp": "2026-02-04T15:08:23.820718",
+    "date": "2026-02-04",
+    "day_of_week": "Wednesday",
+    "hour": 15,
+    "activity_type": "Meeting",
+    "duration_minutes": 46,
+    "productivity_score": 6.350129567410419,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-02-04T15:13:23.820718",
+    "date": "2026-02-04",
+    "day_of_week": "Wednesday",
+    "hour": 15,
+    "activity_type": "Meeting",
+    "duration_minutes": 86,
+    "productivity_score": 7.30401736732575,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-02-04T15:21:23.820718",
+    "date": "2026-02-04",
+    "day_of_week": "Wednesday",
+    "hour": 15,
+    "activity_type": "Deep Work",
+    "duration_minutes": 63,
+    "productivity_score": 9.012730695387212,
+    "energy_level": "high"
+  },
+  {
+    "timestamp": "2026-02-04T15:52:23.820718",
+    "date": "2026-02-04",
+    "day_of_week": "Wednesday",
+    "hour": 15,
+    "activity_type": "Break",
+    "duration_minutes": 23,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-02-04T16:13:23.820718",
+    "date": "2026-02-04",
+    "day_of_week": "Wednesday",
+    "hour": 16,
+    "activity_type": "Email/Communication",
+    "duration_minutes": 21,
+    "productivity_score": 6.087241205284832,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-02-04T16:18:23.820718",
+    "date": "2026-02-04",
+    "day_of_week": "Wednesday",
+    "hour": 16,
+    "activity_type": "Email/Communication",
+    "duration_minutes": 36,
+    "productivity_score": 6.69255080990471,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-02-05T09:04:23.820718",
+    "date": "2026-02-05",
+    "day_of_week": "Thursday",
+    "hour": 9,
+    "activity_type": "Email/Communication",
+    "duration_minutes": 24,
+    "productivity_score": 6.464728173891782,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-02-05T09:31:23.820718",
+    "date": "2026-02-05",
+    "day_of_week": "Thursday",
+    "hour": 9,
+    "activity_type": "Email/Communication",
+    "duration_minutes": 25,
+    "productivity_score": 6.943807263254606,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-02-05T11:00:23.820718",
+    "date": "2026-02-05",
+    "day_of_week": "Thursday",
+    "hour": 11,
+    "activity_type": "Meeting",
+    "duration_minutes": 59,
+    "productivity_score": 5.730025140300171,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-02-05T13:16:23.820718",
+    "date": "2026-02-05",
+    "day_of_week": "Thursday",
+    "hour": 13,
+    "activity_type": "Break",
+    "duration_minutes": 29,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-02-05T14:05:23.820718",
+    "date": "2026-02-05",
+    "day_of_week": "Thursday",
+    "hour": 14,
+    "activity_type": "Deep Work",
+    "duration_minutes": 80,
+    "productivity_score": 9.974930133591197,
+    "energy_level": "high"
+  },
+  {
+    "timestamp": "2026-02-05T14:40:23.820718",
+    "date": "2026-02-05",
+    "day_of_week": "Thursday",
+    "hour": 14,
+    "activity_type": "Deep Work",
+    "duration_minutes": 69,
+    "productivity_score": 8.552560981939877,
+    "energy_level": "high"
+  },
+  {
+    "timestamp": "2026-02-05T15:44:23.820718",
+    "date": "2026-02-05",
+    "day_of_week": "Thursday",
+    "hour": 15,
+    "activity_type": "Break",
+    "duration_minutes": 30,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-02-05T16:13:23.820718",
+    "date": "2026-02-05",
+    "day_of_week": "Thursday",
+    "hour": 16,
+    "activity_type": "Meeting",
+    "duration_minutes": 83,
+    "productivity_score": 6.512720098031311,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-02-05T17:39:23.820718",
+    "date": "2026-02-05",
+    "day_of_week": "Thursday",
+    "hour": 17,
+    "activity_type": "Admin Tasks",
+    "duration_minutes": 43,
+    "productivity_score": 5.912550313971105,
+    "energy_level": "low"
+  },
+  {
+    "timestamp": "2026-02-05T17:52:23.820718",
+    "date": "2026-02-05",
+    "day_of_week": "Thursday",
+    "hour": 17,
+    "activity_type": "Admin Tasks",
+    "duration_minutes": 37,
+    "productivity_score": 3.1763280979590416,
+    "energy_level": "low"
+  },
+  {
+    "timestamp": "2026-02-06T09:00:23.820718",
+    "date": "2026-02-06",
+    "day_of_week": "Friday",
+    "hour": 9,
+    "activity_type": "Deep Work",
+    "duration_minutes": 92,
+    "productivity_score": 8.25640332640463,
+    "energy_level": "very_high"
+  },
+  {
+    "timestamp": "2026-02-06T09:45:23.820718",
+    "date": "2026-02-06",
+    "day_of_week": "Friday",
+    "hour": 9,
+    "activity_type": "Break",
+    "duration_minutes": 26,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-02-06T10:23:23.820718",
+    "date": "2026-02-06",
+    "day_of_week": "Friday",
+    "hour": 10,
+    "activity_type": "Deep Work",
+    "duration_minutes": 54,
+    "productivity_score": 8.777801153150909,
+    "energy_level": "very_high"
+  },
+  {
+    "timestamp": "2026-02-06T10:43:23.820718",
+    "date": "2026-02-06",
+    "day_of_week": "Friday",
+    "hour": 10,
+    "activity_type": "Deep Work",
+    "duration_minutes": 52,
+    "productivity_score": 8.172669872164887,
+    "energy_level": "very_high"
+  },
+  {
+    "timestamp": "2026-02-06T10:54:23.820718",
+    "date": "2026-02-06",
+    "day_of_week": "Friday",
+    "hour": 10,
+    "activity_type": "Email/Communication",
+    "duration_minutes": 28,
+    "productivity_score": 5.975488507601478,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-02-06T13:01:23.820718",
+    "date": "2026-02-06",
+    "day_of_week": "Friday",
+    "hour": 13,
+    "activity_type": "Meeting",
+    "duration_minutes": 75,
+    "productivity_score": 5.952779506472168,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-02-06T13:48:23.820718",
+    "date": "2026-02-06",
+    "day_of_week": "Friday",
+    "hour": 13,
+    "activity_type": "Break",
+    "duration_minutes": 23,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-02-06T14:48:23.820718",
+    "date": "2026-02-06",
+    "day_of_week": "Friday",
+    "hour": 14,
+    "activity_type": "Break",
+    "duration_minutes": 17,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-02-06T14:51:23.820718",
+    "date": "2026-02-06",
+    "day_of_week": "Friday",
+    "hour": 14,
+    "activity_type": "Email/Communication",
+    "duration_minutes": 18,
+    "productivity_score": 5.190873198563303,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-02-06T16:02:23.820718",
+    "date": "2026-02-06",
+    "day_of_week": "Friday",
+    "hour": 16,
+    "activity_type": "Admin Tasks",
+    "duration_minutes": 30,
+    "productivity_score": 5.721581625921499,
+    "energy_level": "low"
+  },
+  {
+    "timestamp": "2026-02-09T08:25:23.820718",
+    "date": "2026-02-09",
+    "day_of_week": "Monday",
+    "hour": 8,
+    "activity_type": "Admin Tasks",
+    "duration_minutes": 23,
+    "productivity_score": 5.482737521696617,
+    "energy_level": "low"
+  },
+  {
+    "timestamp": "2026-02-09T08:30:23.820718",
+    "date": "2026-02-09",
+    "day_of_week": "Monday",
+    "hour": 8,
+    "activity_type": "Admin Tasks",
+    "duration_minutes": 22,
+    "productivity_score": 4.684351031433671,
+    "energy_level": "low"
+  },
+  {
+    "timestamp": "2026-02-09T09:14:23.820718",
+    "date": "2026-02-09",
+    "day_of_week": "Monday",
+    "hour": 9,
+    "activity_type": "Break",
+    "duration_minutes": 14,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-02-09T11:04:23.820718",
+    "date": "2026-02-09",
+    "day_of_week": "Monday",
+    "hour": 11,
+    "activity_type": "Deep Work",
+    "duration_minutes": 55,
+    "productivity_score": 9.051600021954105,
+    "energy_level": "very_high"
+  },
+  {
+    "timestamp": "2026-02-09T13:14:23.820718",
+    "date": "2026-02-09",
+    "day_of_week": "Monday",
+    "hour": 13,
+    "activity_type": "Email/Communication",
+    "duration_minutes": 40,
+    "productivity_score": 6.978750659874109,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-02-09T14:38:23.820718",
+    "date": "2026-02-09",
+    "day_of_week": "Monday",
+    "hour": 14,
+    "activity_type": "Deep Work",
+    "duration_minutes": 100,
+    "productivity_score": 9.594652574714583,
+    "energy_level": "high"
+  },
+  {
+    "timestamp": "2026-02-09T14:47:23.820718",
+    "date": "2026-02-09",
+    "day_of_week": "Monday",
+    "hour": 14,
+    "activity_type": "Deep Work",
+    "duration_minutes": 70,
+    "productivity_score": 9.698086697330394,
+    "energy_level": "high"
+  },
+  {
+    "timestamp": "2026-02-09T15:13:23.820718",
+    "date": "2026-02-09",
+    "day_of_week": "Monday",
+    "hour": 15,
+    "activity_type": "Break",
+    "duration_minutes": 13,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-02-09T16:16:23.820718",
+    "date": "2026-02-09",
+    "day_of_week": "Monday",
+    "hour": 16,
+    "activity_type": "Email/Communication",
+    "duration_minutes": 24,
+    "productivity_score": 4.346841465026137,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-02-09T17:00:23.820718",
+    "date": "2026-02-09",
+    "day_of_week": "Monday",
+    "hour": 17,
+    "activity_type": "Admin Tasks",
+    "duration_minutes": 24,
+    "productivity_score": 3.6170803289908253,
+    "energy_level": "low"
+  },
+  {
+    "timestamp": "2026-02-09T17:13:23.820718",
+    "date": "2026-02-09",
+    "day_of_week": "Monday",
+    "hour": 17,
+    "activity_type": "Break",
+    "duration_minutes": 15,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-02-09T17:33:23.820718",
+    "date": "2026-02-09",
+    "day_of_week": "Monday",
+    "hour": 17,
+    "activity_type": "Break",
+    "duration_minutes": 15,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-02-09T17:41:23.820718",
+    "date": "2026-02-09",
+    "day_of_week": "Monday",
+    "hour": 17,
+    "activity_type": "Email/Communication",
+    "duration_minutes": 41,
+    "productivity_score": 6.867446747093142,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-02-10T08:07:23.820718",
+    "date": "2026-02-10",
+    "day_of_week": "Tuesday",
+    "hour": 8,
+    "activity_type": "Admin Tasks",
+    "duration_minutes": 29,
+    "productivity_score": 5.355960699872552,
+    "energy_level": "low"
+  },
+  {
+    "timestamp": "2026-02-10T08:58:23.820718",
+    "date": "2026-02-10",
+    "day_of_week": "Tuesday",
+    "hour": 8,
+    "activity_type": "Admin Tasks",
+    "duration_minutes": 35,
+    "productivity_score": 3.2498281522600023,
+    "energy_level": "low"
+  },
+  {
+    "timestamp": "2026-02-10T11:24:23.820718",
+    "date": "2026-02-10",
+    "day_of_week": "Tuesday",
+    "hour": 11,
+    "activity_type": "Deep Work",
+    "duration_minutes": 76,
+    "productivity_score": 9.375914004360299,
+    "energy_level": "high"
+  },
+  {
+    "timestamp": "2026-02-10T11:41:23.820718",
+    "date": "2026-02-10",
+    "day_of_week": "Tuesday",
+    "hour": 11,
+    "activity_type": "Break",
+    "duration_minutes": 12,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-02-10T12:20:23.820718",
+    "date": "2026-02-10",
+    "day_of_week": "Tuesday",
+    "hour": 12,
+    "activity_type": "Email/Communication",
+    "duration_minutes": 33,
+    "productivity_score": 4.251525134595544,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-02-10T12:55:23.820718",
+    "date": "2026-02-10",
+    "day_of_week": "Tuesday",
+    "hour": 12,
+    "activity_type": "Break",
+    "duration_minutes": 20,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-02-10T13:28:23.820718",
+    "date": "2026-02-10",
+    "day_of_week": "Tuesday",
+    "hour": 13,
+    "activity_type": "Email/Communication",
+    "duration_minutes": 27,
+    "productivity_score": 5.616862236800188,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-02-10T14:47:23.820718",
+    "date": "2026-02-10",
+    "day_of_week": "Tuesday",
+    "hour": 14,
+    "activity_type": "Break",
+    "duration_minutes": 16,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-02-10T14:54:23.820718",
+    "date": "2026-02-10",
+    "day_of_week": "Tuesday",
+    "hour": 14,
+    "activity_type": "Break",
+    "duration_minutes": 18,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-02-10T15:08:23.820718",
+    "date": "2026-02-10",
+    "day_of_week": "Tuesday",
+    "hour": 15,
+    "activity_type": "Deep Work",
+    "duration_minutes": 72,
+    "productivity_score": 8.409492756390112,
+    "energy_level": "high"
+  },
+  {
+    "timestamp": "2026-02-10T15:47:23.820718",
+    "date": "2026-02-10",
+    "day_of_week": "Tuesday",
+    "hour": 15,
+    "activity_type": "Deep Work",
+    "duration_minutes": 107,
+    "productivity_score": 9.194322034082855,
+    "energy_level": "high"
+  },
+  {
+    "timestamp": "2026-02-10T16:50:23.820718",
+    "date": "2026-02-10",
+    "day_of_week": "Tuesday",
+    "hour": 16,
+    "activity_type": "Deep Work",
+    "duration_minutes": 60,
+    "productivity_score": 8.56515945265095,
+    "energy_level": "high"
+  },
+  {
+    "timestamp": "2026-02-10T17:10:23.820718",
+    "date": "2026-02-10",
+    "day_of_week": "Tuesday",
+    "hour": 17,
+    "activity_type": "Email/Communication",
+    "duration_minutes": 24,
+    "productivity_score": 6.269218771856175,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-02-10T17:15:23.820718",
+    "date": "2026-02-10",
+    "day_of_week": "Tuesday",
+    "hour": 17,
+    "activity_type": "Admin Tasks",
+    "duration_minutes": 33,
+    "productivity_score": 3.952040904434858,
+    "energy_level": "low"
+  },
+  {
+    "timestamp": "2026-02-11T08:09:23.820718",
+    "date": "2026-02-11",
+    "day_of_week": "Wednesday",
+    "hour": 8,
+    "activity_type": "Email/Communication",
+    "duration_minutes": 23,
+    "productivity_score": 4.198288606911678,
+    "energy_level": "low"
+  },
+  {
+    "timestamp": "2026-02-11T10:26:23.820718",
+    "date": "2026-02-11",
+    "day_of_week": "Wednesday",
+    "hour": 10,
+    "activity_type": "Meeting",
+    "duration_minutes": 73,
+    "productivity_score": 5.155356857101162,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-02-11T11:36:23.820718",
+    "date": "2026-02-11",
+    "day_of_week": "Wednesday",
+    "hour": 11,
+    "activity_type": "Break",
+    "duration_minutes": 17,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-02-11T12:37:23.820718",
+    "date": "2026-02-11",
+    "day_of_week": "Wednesday",
+    "hour": 12,
+    "activity_type": "Email/Communication",
+    "duration_minutes": 29,
+    "productivity_score": 6.052333488211085,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-02-11T12:41:23.820718",
+    "date": "2026-02-11",
+    "day_of_week": "Wednesday",
+    "hour": 12,
+    "activity_type": "Break",
+    "duration_minutes": 21,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-02-11T14:51:23.820718",
+    "date": "2026-02-11",
+    "day_of_week": "Wednesday",
+    "hour": 14,
+    "activity_type": "Deep Work",
+    "duration_minutes": 56,
+    "productivity_score": 8.734021055240495,
+    "energy_level": "very_high"
+  },
+  {
+    "timestamp": "2026-02-11T15:19:23.820718",
+    "date": "2026-02-11",
+    "day_of_week": "Wednesday",
+    "hour": 15,
+    "activity_type": "Meeting",
+    "duration_minutes": 39,
+    "productivity_score": 6.111057380273685,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-02-11T15:23:23.820718",
+    "date": "2026-02-11",
+    "day_of_week": "Wednesday",
+    "hour": 15,
+    "activity_type": "Deep Work",
+    "duration_minutes": 87,
+    "productivity_score": 8.200869730248655,
+    "energy_level": "very_high"
+  },
+  {
+    "timestamp": "2026-02-11T16:09:23.820718",
+    "date": "2026-02-11",
+    "day_of_week": "Wednesday",
+    "hour": 16,
+    "activity_type": "Email/Communication",
+    "duration_minutes": 18,
+    "productivity_score": 4.94159781852654,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-02-11T16:26:23.820718",
+    "date": "2026-02-11",
+    "day_of_week": "Wednesday",
+    "hour": 16,
+    "activity_type": "Email/Communication",
+    "duration_minutes": 37,
+    "productivity_score": 5.664700078514169,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-02-11T16:48:23.820718",
+    "date": "2026-02-11",
+    "day_of_week": "Wednesday",
+    "hour": 16,
+    "activity_type": "Break",
+    "duration_minutes": 15,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-02-11T17:03:23.820718",
+    "date": "2026-02-11",
+    "day_of_week": "Wednesday",
+    "hour": 17,
+    "activity_type": "Admin Tasks",
+    "duration_minutes": 42,
+    "productivity_score": 3.8248089030208603,
+    "energy_level": "low"
+  },
+  {
+    "timestamp": "2026-02-11T18:45:23.820718",
+    "date": "2026-02-11",
+    "day_of_week": "Wednesday",
+    "hour": 18,
+    "activity_type": "Admin Tasks",
+    "duration_minutes": 36,
+    "productivity_score": 3.4843938536056256,
+    "energy_level": "low"
+  },
+  {
+    "timestamp": "2026-02-12T08:03:23.820718",
+    "date": "2026-02-12",
+    "day_of_week": "Thursday",
+    "hour": 8,
+    "activity_type": "Admin Tasks",
+    "duration_minutes": 17,
+    "productivity_score": 4.955774243229946,
+    "energy_level": "low"
+  },
+  {
+    "timestamp": "2026-02-12T09:19:23.820718",
+    "date": "2026-02-12",
+    "day_of_week": "Thursday",
+    "hour": 9,
+    "activity_type": "Break",
+    "duration_minutes": 19,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-02-12T09:43:23.820718",
+    "date": "2026-02-12",
+    "day_of_week": "Thursday",
+    "hour": 9,
+    "activity_type": "Email/Communication",
+    "duration_minutes": 29,
+    "productivity_score": 5.070034673768802,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-02-12T10:00:23.820718",
+    "date": "2026-02-12",
+    "day_of_week": "Thursday",
+    "hour": 10,
+    "activity_type": "Deep Work",
+    "duration_minutes": 107,
+    "productivity_score": 9.11951819593342,
+    "energy_level": "very_high"
+  },
+  {
+    "timestamp": "2026-02-12T10:38:23.820718",
+    "date": "2026-02-12",
+    "day_of_week": "Thursday",
+    "hour": 10,
+    "activity_type": "Break",
+    "duration_minutes": 18,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-02-12T11:34:23.820718",
+    "date": "2026-02-12",
+    "day_of_week": "Thursday",
+    "hour": 11,
+    "activity_type": "Break",
+    "duration_minutes": 16,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-02-12T13:00:23.820718",
+    "date": "2026-02-12",
+    "day_of_week": "Thursday",
+    "hour": 13,
+    "activity_type": "Meeting",
+    "duration_minutes": 71,
+    "productivity_score": 5.983553116753249,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-02-12T13:07:23.820718",
+    "date": "2026-02-12",
+    "day_of_week": "Thursday",
+    "hour": 13,
+    "activity_type": "Meeting",
+    "duration_minutes": 61,
+    "productivity_score": 7.091785718189256,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-02-12T13:26:23.820718",
+    "date": "2026-02-12",
+    "day_of_week": "Thursday",
+    "hour": 13,
+    "activity_type": "Break",
+    "duration_minutes": 16,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-02-12T13:56:23.820718",
+    "date": "2026-02-12",
+    "day_of_week": "Thursday",
+    "hour": 13,
+    "activity_type": "Email/Communication",
+    "duration_minutes": 39,
+    "productivity_score": 5.7887058150988935,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-02-12T16:09:23.820718",
+    "date": "2026-02-12",
+    "day_of_week": "Thursday",
+    "hour": 16,
+    "activity_type": "Deep Work",
+    "duration_minutes": 77,
+    "productivity_score": 9.347726825895759,
+    "energy_level": "very_high"
+  },
+  {
+    "timestamp": "2026-02-12T17:52:23.820718",
+    "date": "2026-02-12",
+    "day_of_week": "Thursday",
+    "hour": 17,
+    "activity_type": "Admin Tasks",
+    "duration_minutes": 24,
+    "productivity_score": 4.5194837476148315,
+    "energy_level": "low"
+  },
+  {
+    "timestamp": "2026-02-13T10:04:23.820718",
+    "date": "2026-02-13",
+    "day_of_week": "Friday",
+    "hour": 10,
+    "activity_type": "Break",
+    "duration_minutes": 29,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-02-13T10:16:23.820718",
+    "date": "2026-02-13",
+    "day_of_week": "Friday",
+    "hour": 10,
+    "activity_type": "Email/Communication",
+    "duration_minutes": 19,
+    "productivity_score": 4.793995714365715,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-02-13T10:16:23.820718",
+    "date": "2026-02-13",
+    "day_of_week": "Friday",
+    "hour": 10,
+    "activity_type": "Break",
+    "duration_minutes": 12,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-02-13T10:59:23.820718",
+    "date": "2026-02-13",
+    "day_of_week": "Friday",
+    "hour": 10,
+    "activity_type": "Deep Work",
+    "duration_minutes": 86,
+    "productivity_score": 8.208288486144138,
+    "energy_level": "very_high"
+  },
+  {
+    "timestamp": "2026-02-13T11:14:23.820718",
+    "date": "2026-02-13",
+    "day_of_week": "Friday",
+    "hour": 11,
+    "activity_type": "Deep Work",
+    "duration_minutes": 100,
+    "productivity_score": 9.819271643418627,
+    "energy_level": "very_high"
+  },
+  {
+    "timestamp": "2026-02-13T13:18:23.820718",
+    "date": "2026-02-13",
+    "day_of_week": "Friday",
+    "hour": 13,
+    "activity_type": "Meeting",
+    "duration_minutes": 87,
+    "productivity_score": 6.425958325628558,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-02-13T13:54:23.820718",
+    "date": "2026-02-13",
+    "day_of_week": "Friday",
+    "hour": 13,
+    "activity_type": "Break",
+    "duration_minutes": 17,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-02-13T15:15:23.820718",
+    "date": "2026-02-13",
+    "day_of_week": "Friday",
+    "hour": 15,
+    "activity_type": "Meeting",
+    "duration_minutes": 73,
+    "productivity_score": 7.572506878389474,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-02-13T16:00:23.820718",
+    "date": "2026-02-13",
+    "day_of_week": "Friday",
+    "hour": 16,
+    "activity_type": "Break",
+    "duration_minutes": 30,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-02-13T16:22:23.820718",
+    "date": "2026-02-13",
+    "day_of_week": "Friday",
+    "hour": 16,
+    "activity_type": "Admin Tasks",
+    "duration_minutes": 23,
+    "productivity_score": 5.485670609510182,
+    "energy_level": "low"
+  },
+  {
+    "timestamp": "2026-02-16T08:26:23.820718",
+    "date": "2026-02-16",
+    "day_of_week": "Monday",
+    "hour": 8,
+    "activity_type": "Admin Tasks",
+    "duration_minutes": 24,
+    "productivity_score": 5.940606669171769,
+    "energy_level": "low"
+  },
+  {
+    "timestamp": "2026-02-16T09:47:23.820718",
+    "date": "2026-02-16",
+    "day_of_week": "Monday",
+    "hour": 9,
+    "activity_type": "Deep Work",
+    "duration_minutes": 63,
+    "productivity_score": 9.807694442549408,
+    "energy_level": "very_high"
+  },
+  {
+    "timestamp": "2026-02-16T09:58:23.820718",
+    "date": "2026-02-16",
+    "day_of_week": "Monday",
+    "hour": 9,
+    "activity_type": "Break",
+    "duration_minutes": 18,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-02-16T11:28:23.820718",
+    "date": "2026-02-16",
+    "day_of_week": "Monday",
+    "hour": 11,
+    "activity_type": "Deep Work",
+    "duration_minutes": 67,
+    "productivity_score": 8.147097431867442,
+    "energy_level": "high"
+  },
+  {
+    "timestamp": "2026-02-16T12:16:23.820718",
+    "date": "2026-02-16",
+    "day_of_week": "Monday",
+    "hour": 12,
+    "activity_type": "Meeting",
+    "duration_minutes": 56,
+    "productivity_score": 7.684206875308216,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-02-16T13:27:23.820718",
+    "date": "2026-02-16",
+    "day_of_week": "Monday",
+    "hour": 13,
+    "activity_type": "Email/Communication",
+    "duration_minutes": 25,
+    "productivity_score": 5.90288913306563,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-02-16T13:52:23.820718",
+    "date": "2026-02-16",
+    "day_of_week": "Monday",
+    "hour": 13,
+    "activity_type": "Email/Communication",
+    "duration_minutes": 29,
+    "productivity_score": 5.577264541347927,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-02-16T14:48:23.820718",
+    "date": "2026-02-16",
+    "day_of_week": "Monday",
+    "hour": 14,
+    "activity_type": "Deep Work",
+    "duration_minutes": 112,
+    "productivity_score": 9.065621243555842,
+    "energy_level": "very_high"
+  },
+  {
+    "timestamp": "2026-02-16T15:05:23.820718",
+    "date": "2026-02-16",
+    "day_of_week": "Monday",
+    "hour": 15,
+    "activity_type": "Deep Work",
+    "duration_minutes": 115,
+    "productivity_score": 8.758876680717536,
+    "energy_level": "very_high"
+  },
+  {
+    "timestamp": "2026-02-16T15:15:23.820718",
+    "date": "2026-02-16",
+    "day_of_week": "Monday",
+    "hour": 15,
+    "activity_type": "Break",
+    "duration_minutes": 25,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-02-16T15:17:23.820718",
+    "date": "2026-02-16",
+    "day_of_week": "Monday",
+    "hour": 15,
+    "activity_type": "Break",
+    "duration_minutes": 27,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-02-16T16:02:23.820718",
+    "date": "2026-02-16",
+    "day_of_week": "Monday",
+    "hour": 16,
+    "activity_type": "Meeting",
+    "duration_minutes": 47,
+    "productivity_score": 7.0390242286969436,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-02-16T16:10:23.820718",
+    "date": "2026-02-16",
+    "day_of_week": "Monday",
+    "hour": 16,
+    "activity_type": "Meeting",
+    "duration_minutes": 70,
+    "productivity_score": 6.869596989456429,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-02-16T16:10:23.820718",
+    "date": "2026-02-16",
+    "day_of_week": "Monday",
+    "hour": 16,
+    "activity_type": "Break",
+    "duration_minutes": 17,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-02-16T17:53:23.820718",
+    "date": "2026-02-16",
+    "day_of_week": "Monday",
+    "hour": 17,
+    "activity_type": "Email/Communication",
+    "duration_minutes": 20,
+    "productivity_score": 5.130659241042184,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-02-16T18:11:23.820718",
+    "date": "2026-02-16",
+    "day_of_week": "Monday",
+    "hour": 18,
+    "activity_type": "Admin Tasks",
+    "duration_minutes": 27,
+    "productivity_score": 3.918132280754147,
+    "energy_level": "low"
+  },
+  {
+    "timestamp": "2026-02-16T18:41:23.820718",
+    "date": "2026-02-16",
+    "day_of_week": "Monday",
+    "hour": 18,
+    "activity_type": "Admin Tasks",
+    "duration_minutes": 29,
+    "productivity_score": 3.9086721390624257,
+    "energy_level": "low"
+  },
+  {
+    "timestamp": "2026-02-17T08:18:23.820718",
+    "date": "2026-02-17",
+    "day_of_week": "Tuesday",
+    "hour": 8,
+    "activity_type": "Admin Tasks",
+    "duration_minutes": 41,
+    "productivity_score": 5.812865637216685,
+    "energy_level": "low"
+  },
+  {
+    "timestamp": "2026-02-17T09:06:23.820718",
+    "date": "2026-02-17",
+    "day_of_week": "Tuesday",
+    "hour": 9,
+    "activity_type": "Break",
+    "duration_minutes": 25,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-02-17T09:16:23.820718",
+    "date": "2026-02-17",
+    "day_of_week": "Tuesday",
+    "hour": 9,
+    "activity_type": "Deep Work",
+    "duration_minutes": 105,
+    "productivity_score": 8.889264590528022,
+    "energy_level": "very_high"
+  },
+  {
+    "timestamp": "2026-02-17T11:59:23.820718",
+    "date": "2026-02-17",
+    "day_of_week": "Tuesday",
+    "hour": 11,
+    "activity_type": "Break",
+    "duration_minutes": 21,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-02-17T13:59:23.820718",
+    "date": "2026-02-17",
+    "day_of_week": "Tuesday",
+    "hour": 13,
+    "activity_type": "Email/Communication",
+    "duration_minutes": 39,
+    "productivity_score": 6.018905986066905,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-02-17T14:26:23.820718",
+    "date": "2026-02-17",
+    "day_of_week": "Tuesday",
+    "hour": 14,
+    "activity_type": "Meeting",
+    "duration_minutes": 90,
+    "productivity_score": 7.267615944190302,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-02-17T14:38:23.820718",
+    "date": "2026-02-17",
+    "day_of_week": "Tuesday",
+    "hour": 14,
+    "activity_type": "Break",
+    "duration_minutes": 27,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-02-17T15:58:23.820718",
+    "date": "2026-02-17",
+    "day_of_week": "Tuesday",
+    "hour": 15,
+    "activity_type": "Deep Work",
+    "duration_minutes": 104,
+    "productivity_score": 9.907728172178038,
+    "energy_level": "high"
+  },
+  {
+    "timestamp": "2026-02-17T16:16:23.820718",
+    "date": "2026-02-17",
+    "day_of_week": "Tuesday",
+    "hour": 16,
+    "activity_type": "Break",
+    "duration_minutes": 24,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-02-17T17:53:23.820718",
+    "date": "2026-02-17",
+    "day_of_week": "Tuesday",
+    "hour": 17,
+    "activity_type": "Email/Communication",
+    "duration_minutes": 20,
+    "productivity_score": 5.443745308915442,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-02-18T10:16:23.820718",
+    "date": "2026-02-18",
+    "day_of_week": "Wednesday",
+    "hour": 10,
+    "activity_type": "Deep Work",
+    "duration_minutes": 56,
+    "productivity_score": 8.063556887366776,
+    "energy_level": "very_high"
+  },
+  {
+    "timestamp": "2026-02-18T10:53:23.820718",
+    "date": "2026-02-18",
+    "day_of_week": "Wednesday",
+    "hour": 10,
+    "activity_type": "Break",
+    "duration_minutes": 15,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-02-18T12:26:23.820718",
+    "date": "2026-02-18",
+    "day_of_week": "Wednesday",
+    "hour": 12,
+    "activity_type": "Break",
+    "duration_minutes": 13,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-02-18T12:33:23.820718",
+    "date": "2026-02-18",
+    "day_of_week": "Wednesday",
+    "hour": 12,
+    "activity_type": "Break",
+    "duration_minutes": 12,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-02-18T13:46:23.820718",
+    "date": "2026-02-18",
+    "day_of_week": "Wednesday",
+    "hour": 13,
+    "activity_type": "Deep Work",
+    "duration_minutes": 76,
+    "productivity_score": 9.734176386570493,
+    "energy_level": "very_high"
+  },
+  {
+    "timestamp": "2026-02-18T14:26:23.820718",
+    "date": "2026-02-18",
+    "day_of_week": "Wednesday",
+    "hour": 14,
+    "activity_type": "Deep Work",
+    "duration_minutes": 91,
+    "productivity_score": 8.8834351007378,
+    "energy_level": "high"
+  },
+  {
+    "timestamp": "2026-02-18T14:59:23.820718",
+    "date": "2026-02-18",
+    "day_of_week": "Wednesday",
+    "hour": 14,
+    "activity_type": "Break",
+    "duration_minutes": 30,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-02-18T15:53:23.820718",
+    "date": "2026-02-18",
+    "day_of_week": "Wednesday",
+    "hour": 15,
+    "activity_type": "Deep Work",
+    "duration_minutes": 69,
+    "productivity_score": 8.867721022332217,
+    "energy_level": "high"
+  },
+  {
+    "timestamp": "2026-02-18T16:16:23.820718",
+    "date": "2026-02-18",
+    "day_of_week": "Wednesday",
+    "hour": 16,
+    "activity_type": "Email/Communication",
+    "duration_minutes": 44,
+    "productivity_score": 5.398490187987935,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-02-18T18:32:23.820718",
+    "date": "2026-02-18",
+    "day_of_week": "Wednesday",
+    "hour": 18,
+    "activity_type": "Admin Tasks",
+    "duration_minutes": 24,
+    "productivity_score": 4.074433462941011,
+    "energy_level": "low"
+  },
+  {
+    "timestamp": "2026-02-19T08:23:23.820718",
+    "date": "2026-02-19",
+    "day_of_week": "Thursday",
+    "hour": 8,
+    "activity_type": "Email/Communication",
+    "duration_minutes": 28,
+    "productivity_score": 4.776129443407729,
+    "energy_level": "low"
+  },
+  {
+    "timestamp": "2026-02-19T09:26:23.820718",
+    "date": "2026-02-19",
+    "day_of_week": "Thursday",
+    "hour": 9,
+    "activity_type": "Email/Communication",
+    "duration_minutes": 43,
+    "productivity_score": 6.043082265401944,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-02-19T11:38:23.820718",
+    "date": "2026-02-19",
+    "day_of_week": "Thursday",
+    "hour": 11,
+    "activity_type": "Break",
+    "duration_minutes": 10,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-02-19T12:18:23.820718",
+    "date": "2026-02-19",
+    "day_of_week": "Thursday",
+    "hour": 12,
+    "activity_type": "Email/Communication",
+    "duration_minutes": 21,
+    "productivity_score": 6.4106164438213575,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-02-19T12:45:23.820718",
+    "date": "2026-02-19",
+    "day_of_week": "Thursday",
+    "hour": 12,
+    "activity_type": "Break",
+    "duration_minutes": 22,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-02-19T13:42:23.820718",
+    "date": "2026-02-19",
+    "day_of_week": "Thursday",
+    "hour": 13,
+    "activity_type": "Email/Communication",
+    "duration_minutes": 33,
+    "productivity_score": 5.783170373866413,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-02-19T14:11:23.820718",
+    "date": "2026-02-19",
+    "day_of_week": "Thursday",
+    "hour": 14,
+    "activity_type": "Deep Work",
+    "duration_minutes": 56,
+    "productivity_score": 9.155821562803672,
+    "energy_level": "high"
+  },
+  {
+    "timestamp": "2026-02-19T14:40:23.820718",
+    "date": "2026-02-19",
+    "day_of_week": "Thursday",
+    "hour": 14,
+    "activity_type": "Deep Work",
+    "duration_minutes": 48,
+    "productivity_score": 9.373860251141917,
+    "energy_level": "very_high"
+  },
+  {
+    "timestamp": "2026-02-19T15:14:23.820718",
+    "date": "2026-02-19",
+    "day_of_week": "Thursday",
+    "hour": 15,
+    "activity_type": "Deep Work",
+    "duration_minutes": 93,
+    "productivity_score": 9.624980509014957,
+    "energy_level": "high"
+  },
+  {
+    "timestamp": "2026-02-19T16:18:23.820718",
+    "date": "2026-02-19",
+    "day_of_week": "Thursday",
+    "hour": 16,
+    "activity_type": "Deep Work",
+    "duration_minutes": 105,
+    "productivity_score": 9.025599736581173,
+    "energy_level": "high"
+  },
+  {
+    "timestamp": "2026-02-19T17:17:23.820718",
+    "date": "2026-02-19",
+    "day_of_week": "Thursday",
+    "hour": 17,
+    "activity_type": "Admin Tasks",
+    "duration_minutes": 36,
+    "productivity_score": 5.44423696510291,
+    "energy_level": "low"
+  },
+  {
+    "timestamp": "2026-02-20T08:07:23.820718",
+    "date": "2026-02-20",
+    "day_of_week": "Friday",
+    "hour": 8,
+    "activity_type": "Admin Tasks",
+    "duration_minutes": 20,
+    "productivity_score": 4.445114174438338,
+    "energy_level": "low"
+  },
+  {
+    "timestamp": "2026-02-20T08:41:23.820718",
+    "date": "2026-02-20",
+    "day_of_week": "Friday",
+    "hour": 8,
+    "activity_type": "Admin Tasks",
+    "duration_minutes": 32,
+    "productivity_score": 5.270805935362713,
+    "energy_level": "low"
+  },
+  {
+    "timestamp": "2026-02-20T10:46:23.820718",
+    "date": "2026-02-20",
+    "day_of_week": "Friday",
+    "hour": 10,
+    "activity_type": "Break",
+    "duration_minutes": 13,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-02-20T11:14:23.820718",
+    "date": "2026-02-20",
+    "day_of_week": "Friday",
+    "hour": 11,
+    "activity_type": "Deep Work",
+    "duration_minutes": 96,
+    "productivity_score": 9.238522693128825,
+    "energy_level": "high"
+  },
+  {
+    "timestamp": "2026-02-20T11:42:23.820718",
+    "date": "2026-02-20",
+    "day_of_week": "Friday",
+    "hour": 11,
+    "activity_type": "Deep Work",
+    "duration_minutes": 72,
+    "productivity_score": 8.66927120981201,
+    "energy_level": "very_high"
+  },
+  {
+    "timestamp": "2026-02-20T13:05:23.820718",
+    "date": "2026-02-20",
+    "day_of_week": "Friday",
+    "hour": 13,
+    "activity_type": "Meeting",
+    "duration_minutes": 55,
+    "productivity_score": 6.960077087159663,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-02-20T13:19:23.820718",
+    "date": "2026-02-20",
+    "day_of_week": "Friday",
+    "hour": 13,
+    "activity_type": "Meeting",
+    "duration_minutes": 69,
+    "productivity_score": 6.613676203261126,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-02-20T14:23:23.820718",
+    "date": "2026-02-20",
+    "day_of_week": "Friday",
+    "hour": 14,
+    "activity_type": "Email/Communication",
+    "duration_minutes": 41,
+    "productivity_score": 6.643102310995963,
+    "energy_level": "medium"
+  },
+  {
+    "timestamp": "2026-02-20T15:37:23.820718",
+    "date": "2026-02-20",
+    "day_of_week": "Friday",
+    "hour": 15,
+    "activity_type": "Break",
+    "duration_minutes": 30,
+    "productivity_score": 0,
+    "energy_level": "recovering"
+  },
+  {
+    "timestamp": "2026-02-20T16:10:23.820718",
+    "date": "2026-02-20",
+    "day_of_week": "Friday",
+    "hour": 16,
+    "activity_type": "Admin Tasks",
+    "duration_minutes": 22,
+    "productivity_score": 5.869033430291506,
+    "energy_level": "low"
+  }
+]

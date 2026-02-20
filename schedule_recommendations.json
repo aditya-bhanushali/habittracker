@@ -1,0 +1,128 @@
+{
+  "recommendations": [
+    {
+      "type": "Deep Work Schedule",
+      "optimal_hours": [],
+      "strategy": "Block 2-3 hour sessions during peak productivity windows",
+      "reasoning": "Your peak productivity hours show 0 strong candidates",
+      "expected_impact": "Increase deep work output by 20-30%"
+    },
+    {
+      "type": "Meeting Consolidation",
+      "meeting_windows": [
+        "12:00-13:00",
+        "17:00-18:00"
+      ],
+      "strategy": "Batch all meetings into 2-3 time slots, preferably 1-2 PM",
+      "reasoning": "These windows have 3.17/10 productivity anyway",
+      "impact_on_peak_hours": "Protect 9-11 AM and 2-4 PM from meeting interruptions",
+      "expected_impact": "Free up 2-3 hours of uninterrupted deep work time"
+    },
+    {
+      "type": "Break Optimization",
+      "recommended_break_hours": [
+        "10:00-10:20",
+        "12:00-12:20"
+      ],
+      "break_strategy": "Take 15-20 min breaks when productivity drops below 5/10",
+      "reasoning": "Pre-emptive breaks prevent deeper energy crashes",
+      "break_types": [
+        "Morning break (10-11 AM): Quick walk or stretch",
+        "Afternoon break (3-4 PM): Step outside for 15-20 minutes"
+      ],
+      "expected_impact": "Improve overall afternoon productivity by 15-25%"
+    },
+    {
+      "type": "Task Batching Strategy",
+      "batches": {
+        "Communication Block": {
+          "activities": [
+            "Email/Communication"
+          ],
+          "best_times": "12:00-12:30 PM, 4:00-4:30 PM",
+          "rationale": "Low context switch, natural social energy times"
+        },
+        "Admin Block": {
+          "activities": [
+            "Admin Tasks"
+          ],
+          "best_times": "8:00-8:30 AM, 5:00-5:30 PM",
+          "rationale": "Start or end of day when deep work is less feasible"
+        },
+        "Deep Work Block": {
+          "activities": [
+            "Deep Work"
+          ],
+          "best_times": "9:00 AM-12:00 PM",
+          "rationale": "Highest productivity: 8.92/10"
+        }
+      },
+      "expected_impact": "Reduce context switching overhead by 30-40%"
+    },
+    {
+      "type": "Weekly Structure",
+      "structure": {
+        "high_output_days": {
+          "days": [
+            "Saturday",
+            "Sunday"
+          ],
+          "focus": "Schedule critical projects and major deadlines",
+          "strategy": "Dedicate to most important deliverables"
+        },
+        "standard_days": {
+          "days": [
+            "Thursday",
+            "Monday"
+          ],
+          "focus": "Regular project work and meetings",
+          "strategy": "Balance deep work with necessary meetings"
+        },
+        "low_energy_days": {
+          "days": [
+            "Friday",
+            "Wednesday",
+            "Tuesday"
+          ],
+          "focus": "Admin, communication, planning",
+          "strategy": "Save routine and low-stakes work for these days"
+        }
+      },
+      "expected_impact": "Align work priorities with energy patterns for 25-35% better outcomes"
+    },
+    {
+      "type": "Distraction Prevention Protocol",
+      "peak_protected_times": [
+        "14:00 - 15:00",
+        "11:00 - 12:00",
+        "15:00 - 16:00"
+      ],
+      "tactics": [
+        "Enable \"Do Not Disturb\" during peak hours",
+        "Close email and chat applications during deep work blocks",
+        "Set an out-of-office message for all communication channels",
+        "Use website blockers on social media during 9-12 AM window",
+        "Schedule all meetings outside peak hours"
+      ],
+      "enforcement": "Treat peak hours as \"focus time\" - same as important meetings",
+      "expected_impact": "Increase deep work output by 35-50%"
+    }
+  ],
+  "summary": {
+    "total_recommendations": 6,
+    "priority_order": [
+      "Deep Work Schedule (highest impact)",
+      "Meeting Consolidation",
+      "Distraction Prevention",
+      "Task Batching",
+      "Break Timing Optimization",
+      "Weekly Structure"
+    ],
+    "implementation_timeline": {
+      "week_1": "Set deep work hours and consolidate meetings",
+      "week_2": "Enable distraction prevention and task batching",
+      "week_3": "Optimize break timing and weekly structure",
+      "week_4": "Monitor and fine-tune based on results"
+    }
+  }
+}

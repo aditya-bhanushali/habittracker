@@ -1,0 +1,352 @@
+{
+  "hourly_productivity": {
+    "8": {
+      "avg_productivity": 4.98,
+      "max_productivity": 5.99,
+      "activity_count": 22,
+      "avg_duration": 27.3,
+      "dominant_activity": "Admin Tasks",
+      "dominant_energy": "low",
+      "activity_distribution": {
+        "Email/Communication": 4,
+        "Admin Tasks": 18
+      }
+    },
+    "9": {
+      "avg_productivity": 5.11,
+      "max_productivity": 9.99,
+      "activity_count": 21,
+      "avg_duration": 49.5,
+      "dominant_activity": "Deep Work",
+      "dominant_energy": "recovering",
+      "activity_distribution": {
+        "Break": 7,
+        "Deep Work": 8,
+        "Email/Communication": 6
+      }
+    },
+    "10": {
+      "avg_productivity": 4.88,
+      "max_productivity": 9.25,
+      "activity_count": 30,
+      "avg_duration": 51.5,
+      "dominant_activity": "Deep Work",
+      "dominant_energy": "recovering",
+      "activity_distribution": {
+        "Deep Work": 15,
+        "Break": 11,
+        "Meeting": 2,
+        "Email/Communication": 2
+      }
+    },
+    "11": {
+      "avg_productivity": 5.31,
+      "max_productivity": 9.87,
+      "activity_count": 23,
+      "avg_duration": 51.0,
+      "dominant_activity": "Deep Work",
+      "dominant_energy": "recovering",
+      "activity_distribution": {
+        "Break": 9,
+        "Deep Work": 13,
+        "Meeting": 1
+      }
+    },
+    "12": {
+      "avg_productivity": 3.17,
+      "max_productivity": 7.68,
+      "activity_count": 22,
+      "avg_duration": 25.6,
+      "dominant_activity": "Email/Communication",
+      "dominant_energy": "medium",
+      "activity_distribution": {
+        "Email/Communication": 10,
+        "Break": 10,
+        "Meeting": 2
+      }
+    },
+    "13": {
+      "avg_productivity": 4.62,
+      "max_productivity": 9.73,
+      "activity_count": 25,
+      "avg_duration": 42.1,
+      "dominant_activity": "Email/Communication",
+      "dominant_energy": "medium",
+      "activity_distribution": {
+        "Meeting": 8,
+        "Email/Communication": 9,
+        "Break": 7,
+        "Deep Work": 1
+      }
+    },
+    "14": {
+      "avg_productivity": 6.15,
+      "max_productivity": 9.97,
+      "activity_count": 30,
+      "avg_duration": 51.7,
+      "dominant_activity": "Deep Work",
+      "dominant_energy": "high",
+      "activity_distribution": {
+        "Meeting": 4,
+        "Deep Work": 14,
+        "Email/Communication": 5,
+        "Break": 7
+      }
+    },
+    "15": {
+      "avg_productivity": 5.23,
+      "max_productivity": 9.91,
+      "activity_count": 33,
+      "avg_duration": 56.3,
+      "dominant_activity": "Deep Work",
+      "dominant_energy": "recovering",
+      "activity_distribution": {
+        "Meeting": 8,
+        "Break": 12,
+        "Deep Work": 13
+      }
+    },
+    "16": {
+      "avg_productivity": 5.22,
+      "max_productivity": 9.35,
+      "activity_count": 27,
+      "avg_duration": 42.1,
+      "dominant_activity": "Email/Communication",
+      "dominant_energy": "medium",
+      "activity_distribution": {
+        "Meeting": 6,
+        "Deep Work": 4,
+        "Admin Tasks": 4,
+        "Email/Communication": 8,
+        "Break": 5
+      }
+    },
+    "17": {
+      "avg_productivity": 3.55,
+      "max_productivity": 6.87,
+      "activity_count": 25,
+      "avg_duration": 26.5,
+      "dominant_activity": "Admin Tasks",
+      "dominant_energy": "low",
+      "activity_distribution": {
+        "Admin Tasks": 14,
+        "Break": 6,
+        "Email/Communication": 5
+      }
+    },
+    "18": {
+      "avg_productivity": 3.92,
+      "max_productivity": 4.2,
+      "activity_count": 5,
+      "avg_duration": 27.8,
+      "dominant_activity": "Admin Tasks",
+      "dominant_energy": "low",
+      "activity_distribution": {
+        "Admin Tasks": 5
+      }
+    }
+  },
+  "daily_patterns": {
+    "Monday": {
+      "avg_productivity": 4.88,
+      "total_work_minutes": 1997,
+      "activity_count": 50,
+      "avg_session_duration": 39.9,
+      "productivity_std_dev": 3.55,
+      "activity_breakdown": {
+        "Deep Work": 13,
+        "Email/Communication": 9,
+        "Break": 14,
+        "Meeting": 4,
+        "Admin Tasks": 10
+      }
+    },
+    "Tuesday": {
+      "avg_productivity": 4.4,
+      "total_work_minutes": 1987,
+      "activity_count": 48,
+      "avg_session_duration": 41.4,
+      "productivity_std_dev": 3.58,
+      "activity_breakdown": {
+        "Break": 16,
+        "Email/Communication": 10,
+        "Deep Work": 11,
+        "Admin Tasks": 8,
+        "Meeting": 3
+      }
+    },
+    "Wednesday": {
+      "avg_productivity": 4.72,
+      "total_work_minutes": 1950,
+      "activity_count": 46,
+      "avg_session_duration": 42.4,
+      "productivity_std_dev": 3.53,
+      "activity_breakdown": {
+        "Admin Tasks": 6,
+        "Break": 14,
+        "Deep Work": 12,
+        "Meeting": 6,
+        "Email/Communication": 8
+      }
+    },
+    "Thursday": {
+      "avg_productivity": 5.18,
+      "total_work_minutes": 2749,
+      "activity_count": 60,
+      "avg_session_duration": 45.8,
+      "productivity_std_dev": 3.35,
+      "activity_breakdown": {
+        "Email/Communication": 13,
+        "Admin Tasks": 9,
+        "Break": 14,
+        "Deep Work": 15,
+        "Meeting": 9
+      }
+    },
+    "Friday": {
+      "avg_productivity": 4.88,
+      "total_work_minutes": 2487,
+      "activity_count": 56,
+      "avg_session_duration": 44.4,
+      "productivity_std_dev": 3.39,
+      "activity_breakdown": {
+        "Admin Tasks": 8,
+        "Deep Work": 14,
+        "Break": 16,
+        "Email/Communication": 9,
+        "Meeting": 9
+      }
+    },
+    "Saturday": {
+      "avg_productivity": 7.18,
+      "total_work_minutes": 105,
+      "activity_count": 2,
+      "avg_session_duration": 52.5,
+      "productivity_std_dev": 1.46,
+      "activity_breakdown": {
+        "Deep Work": 2
+      }
+    },
+    "Sunday": {
+      "avg_productivity": 6.8,
+      "total_work_minutes": 47,
+      "activity_count": 1,
+      "avg_session_duration": 47,
+      "productivity_std_dev": 0,
+      "activity_breakdown": {
+        "Deep Work": 1
+      }
+    }
+  },
+  "peak_hours": [
+    {
+      "hour": "14:00 - 15:00",
+      "avg_productivity": 6.15,
+      "activity_count": 30,
+      "dominant_activity": "Deep Work"
+    },
+    {
+      "hour": "11:00 - 12:00",
+      "avg_productivity": 5.31,
+      "activity_count": 23,
+      "dominant_activity": "Deep Work"
+    },
+    {
+      "hour": "15:00 - 16:00",
+      "avg_productivity": 5.23,
+      "activity_count": 33,
+      "dominant_activity": "Deep Work"
+    },
+    {
+      "hour": "16:00 - 17:00",
+      "avg_productivity": 5.22,
+      "activity_count": 27,
+      "dominant_activity": "Email/Communication"
+    },
+    {
+      "hour": "09:00 - 10:00",
+      "avg_productivity": 5.11,
+      "activity_count": 21,
+      "dominant_activity": "Deep Work"
+    }
+  ],
+  "slump_hours": [
+    {
+      "hour": "12:00 - 13:00",
+      "avg_productivity": 3.17,
+      "activity_count": 22,
+      "dominant_activity": "Email/Communication"
+    },
+    {
+      "hour": "17:00 - 18:00",
+      "avg_productivity": 3.55,
+      "activity_count": 25,
+      "dominant_activity": "Admin Tasks"
+    },
+    {
+      "hour": "18:00 - 19:00",
+      "avg_productivity": 3.92,
+      "activity_count": 5,
+      "dominant_activity": "Admin Tasks"
+    },
+    {
+      "hour": "13:00 - 14:00",
+      "avg_productivity": 4.62,
+      "activity_count": 25,
+      "dominant_activity": "Email/Communication"
+    },
+    {
+      "hour": "10:00 - 11:00",
+      "avg_productivity": 4.88,
+      "activity_count": 30,
+      "dominant_activity": "Deep Work"
+    }
+  ],
+  "activity_effectiveness": {
+    "Deep Work": {
+      "avg_productivity": 8.92,
+      "max_productivity": 9.99,
+      "min_productivity": 6.15,
+      "avg_duration": 78.3,
+      "frequency": 68,
+      "total_time_minutes": 5323,
+      "preferred_energy_level": "very_high"
+    },
+    "Meeting": {
+      "avg_productivity": 6.6,
+      "max_productivity": 7.68,
+      "min_productivity": 5.15,
+      "avg_duration": 60.5,
+      "frequency": 31,
+      "total_time_minutes": 1876,
+      "preferred_energy_level": "medium"
+    },
+    "Email/Communication": {
+      "avg_productivity": 5.61,
+      "max_productivity": 6.98,
+      "min_productivity": 4.2,
+      "avg_duration": 29.6,
+      "frequency": 49,
+      "total_time_minutes": 1449,
+      "preferred_energy_level": "medium"
+    },
+    "Admin Tasks": {
+      "avg_productivity": 4.66,
+      "max_productivity": 5.99,
+      "min_productivity": 3.01,
+      "avg_duration": 28.0,
+      "frequency": 41,
+      "total_time_minutes": 1149,
+      "preferred_energy_level": "low"
+    },
+    "Break": {
+      "avg_productivity": 0,
+      "max_productivity": 0,
+      "min_productivity": 0,
+      "avg_duration": 20.6,
+      "frequency": 74,
+      "total_time_minutes": 1525,
+      "preferred_energy_level": "recovering"
+    }
+  }
+}

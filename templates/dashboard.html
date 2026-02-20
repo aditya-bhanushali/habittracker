@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Analysis Dashboard - Behavioral Habit Pattern Miner</title>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+        
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 15px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+        
+        .header {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px 30px;
+            text-align: center;
+        }
+        
+        .header h1 {
+            font-size: 2.5em;
+            margin-bottom: 10px;
+        }
+        
+        .header p {
+            font-size: 1.1em;
+            opacity: 0.9;
+        }
+        
+        .content {
+            padding: 40px;
+        }
+        
+        .section {
+            margin-bottom: 50px;
+        }
+        
+        .section-title {
+            font-size: 1.8em;
+            color: #667eea;
+            margin-bottom: 25px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #667eea;
+        }
+        
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+        
+        .chart-container {
+            position: relative;
+            height: 400px;
+            background: #f8f9fa;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 20px;
+        }
+        
+        .card {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+            border-left: 5px solid #667eea;
+        }
+        
+        .card.success {
+            border-left-color: #2ecc71;
+            background: linear-gradient(135deg, #d4edda 0%, #c3e6cb 100%);
+        }
+        
+        .card.warning {
+            border-left-color: #f39c12;
+            background: linear-gradient(135deg, #fff3cd 0%, #ffeaa7 100%);
+        }
+        
+        .card h3 {
+            color: #333;
+            margin-bottom: 10px;
+            font-size: 1.2em;
+        }
+        
+        .card p {
+            color: #555;
+            line-height: 1.6;
+            margin: 5px 0;
+        }
+        
+        .metric {
+            text-align: center;
+            padding: 20px;
+            background: white;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        
+        .metric .value {
+            font-size: 2.5em;
+            font-weight: bold;
+            color: #667eea;
+            margin-bottom: 5px;
+        }
+        
+        .metric .label {
+            color: #666;
+            font-size: 0.95em;
+        }
+        
+        .recommendation {
+            background: white;
+            border: 2px solid #667eea;
+            border-radius: 10px;
+            padding: 25px;
+            margin-bottom: 20px;
+        }
+        
+        .recommendation h4 {
+            color: #667eea;
+            margin-bottom: 15px;
+            font-size: 1.3em;
+        }
+        
+        .recommendation .strategy {
+            background: #f0f4ff;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 10px 0;
+            border-left: 4px solid #667eea;
+        }
+        
+        .recommendation .impact {
+            background: #f0fff4;
+            padding: 15px;
+            border-radius: 5px;
+            margin-top: 10px;
+            border-left: 4px solid #2ecc71;
+        }
+        
+        .list-item {
+            padding: 12px;
+            margin: 8px 0;
+            background: white;
+            border-left: 4px solid #667eea;
+            border-radius: 3px;
+        }
+        
+        .footer {
+            background: #f8f9fa;
+            padding: 30px;
+            text-align: center;
+            color: #666;
+            border-top: 1px solid #e0e0e0;
+        }
+        
+        .action-buttons {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            margin-top: 30px;
+            flex-wrap: wrap;
+        }
+        
+        .btn {
+            padding: 12px 30px;
+            border: none;
+            border-radius: 6px;
+            font-size: 1em;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+        
+        .btn-primary {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(102, 126, 234, 0.3);
+        }
+        
+        .btn-secondary {
+            background: #f8f9fa;
+            color: #667eea;
+            border: 2px solid #667eea;
+        }
+        
+        .btn-secondary:hover {
+            background: #667eea;
+            color: white;
+        }
+        
+        @media (max-width: 768px) {
+            .grid-2 {
+                grid-template-columns: 1fr;
+            }
+            .header h1 {
+                font-size: 1.8em;
+            }
+            .content {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>📊 Your Productivity Analysis</h1>
+            <p>Data-Driven Insights & Personalized Recommendations</p>
+        </div>
+        
+        <div class="content" id="analysisContent">
+            <p style="text-align: center; color: #666;">Loading your analysis...</p>
+        </div>
+        
+        <div class="action-buttons">
+            <button class="btn btn-secondary" onclick="window.location.href='/'">← Back to Log Activities</button>
+        </div>
+        
+        <div class="footer">
+            <p>📊 Behavioral Habit Pattern Miner</p>
+            <p style="margin-top: 15px; font-size: 0.9em; color: #999;">Your personalized analysis is ready!</p>
+        </div>
+    </div>
+    
+    <script>
+        // Load analysis data from sessionStorage
+        window.addEventListener('load', function() {
+            const analysisData = sessionStorage.getItem('analysisData');
+            
+            if (!analysisData) {
+                document.getElementById('analysisContent').innerHTML = '<p style="color: red; text-align: center;">No analysis data found. Please generate analysis again.</p>';
+                return;
+            }
+            
+            const data = JSON.parse(analysisData);
+            const analysis = data.analysis;
+            const recommendations = data.recommendations;
+            
+            displayAnalysis(analysis, recommendations);
+        });
+        
+        function displayAnalysis(analysis, recommendations) {
+            const hourly = analysis.hourly_productivity;
+            const daily = analysis.daily_patterns;
+            const peak = analysis.peak_hours;
+            const activity = analysis.activity_effectiveness;
+            
+            let html = '';
+            
+            // Executive Summary
+            html += '<div class="section">';
+            html += '<h2 class="section-title">📊 Executive Summary</h2>';
+            html += '<div class="grid-2">';
+            html += '<div class="metric"><div class="value">' + Object.keys(daily).length + '</div><div class="label">Days Analyzed</div></div>';
+            html += '<div class="metric"><div class="value">' + peak[0]?.avg_productivity || 'N/A' + '</div><div class="label">Peak Productivity</div></div>';
+            html += '</div>';
+            html += '</div>';
+            
+            // Peak Hours
+            html += '<div class="section">';
+            html += '<h2 class="section-title">🚀 Peak Productivity Hours</h2>';
+            html += '<div class="grid-2">';
+            peak.forEach(p => {
+                html += '<div class="card success"><h3>' + p.hour + '</h3><p><strong>Productivity:</strong> ' + p.avg_productivity + '/10</p><p><strong>Activity:</strong> ' + p.dominant_activity + '</p></div>';
+            });
+            html += '</div>';
+            html += '</div>';
+            
+            // Daily Patterns
+            html += '<div class="section">';
+            html += '<h2 class="section-title">📅 Daily Patterns</h2>';
+            html += '<div class="grid-2">';
+            Object.entries(daily).forEach(([day, metrics]) => {
+                html += '<div class="card"><h3>' + day + '</h3><p><strong>Productivity:</strong> ' + metrics.avg_productivity + '/10</p><p><strong>Work Time:</strong> ' + metrics.total_work_minutes + ' min</p></div>';
+            });
+            html += '</div>';
+            html += '</div>';
+            
+            // Activity Effectiveness
+            html += '<div class="section">';
+            html += '<h2 class="section-title">🎯 Activity Effectiveness</h2>';
+            Object.entries(activity).forEach(([actType, metrics]) => {
+                html += '<div class="card"><h3>' + actType + '</h3><p><strong>Avg Productivity:</strong> ' + metrics.avg_productivity + '/10</p><p><strong>Frequency:</strong> ' + metrics.frequency + ' sessions</p><p><strong>Total Time:</strong> ' + metrics.total_time_minutes + ' min</p></div>';
+            });
+            html += '</div>';
+            
+            // Recommendations
+            html += '<div class="section">';
+            html += '<h2 class="section-title">💡 Personalized Recommendations</h2>';
+            recommendations.recommendations.forEach((rec, i) => {
+                html += '<div class="recommendation">';
+                html += '<h4>' + (i+1) + '. ' + rec.type + '</h4>';
+                html += '<div class="strategy"><strong>Strategy:</strong> ' + (rec.strategy || 'See details') + '</div>';
+                if (rec.expected_impact) {
+                    html += '<div class="impact"><strong>Expected Impact:</strong> ' + rec.expected_impact + '</div>';
+                }
+                html += '</div>';
+            });
+            html += '</div>';
+            
+            // Timeline
+            if (recommendations.summary?.implementation_timeline) {
+                html += '<div class="section">';
+                html += '<h2 class="section-title">📋 Implementation Timeline</h2>';
+                html += '<div class="grid-2">';
+                Object.entries(recommendations.summary.implementation_timeline).forEach(([week, action]) => {
+                    html += '<div class="card"><h3>' + week.replace(/_/g, ' ').toUpperCase() + '</h3><p>' + action + '</p></div>';
+                });
+                html += '</div>';
+                html += '</div>';
+            }
+            
+            document.getElementById('analysisContent').innerHTML = html;
+        }
+    </script>
+</body>
+</html>
